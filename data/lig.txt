@@ -1,0 +1,101 @@
+# region|한글|옛용어|English|mesh|붙는 곳|하는 일·기억할 점
+머리|턱관절 가쪽인대|외측인대|Lateral ligament of TMJ|Lateral temporomandibular ligament>Mandible;Temporal bone|관자뼈 광대돌기에서 아래턱뼈목까지|턱이 뒤로 밀리는 것을 막는다
+머리|나비아래턱인대|접하악인대|Sphenomandibular ligament|Sphenomandibular ligament>Mandible;Sphenoid bone|나비뼈가시에서 아래턱뼈 안쪽면의 혀돌기까지|턱관절을 안쪽에서 돕는다
+머리|붓아래턱인대|경돌하악인대|Stylomandibular ligament|Stylomandibular ligament>Mandible;Temporal bone|관자뼈 붓돌기에서 턱뼈각까지|턱이 지나치게 앞으로 나가는 것을 제한한다
+목|붓목뿔인대|경돌설골인대|Stylohyoid ligament|Stylohyoid ligament>Hyoid bone;Temporal bone|관자뼈 붓돌기에서 목뿔뼈 작은뿔까지|목뿔뼈를 매단다
+목|방패목뿔인대·막|갑상설골인대|Thyrohyoid ligaments|Median thyrohyoid ligament;Lateral thyrohyoid ligament>Hyoid bone;Thyroid cartilage|방패연골과 목뿔뼈 사이|후두를 목뿔뼈에 매단다. 목 앞쪽은 강하게 누르지 않는다
+목|목덜미인대|항인대|Nuchal ligament|Nuchal ligament>Occipital bone;Vertebra C*|바깥뒤통수뼈융기에서 C7 가시돌기까지|머리 무게를 지탱하고 등세모근 등이 붙는 자리가 된다
+목|고리십자인대(가로인대 포함)|환추십자인대, 횡인대|Cruciate ligament of atlas (transverse ligament)|~Atlas (C1);Axis (C2)|고리뼈 양쪽 안쪽면을 가로질러 중쇠뼈 치아돌기 뒤를 감싼다. 위아래로 세로다발이 있다|치아돌기가 척수를 누르지 않게 잡아 준다. 손상이 의심되면 목을 움직이지 않는다
+목|날개인대|익상인대|Alar ligaments|~Axis (C2);Occipital bone>Atlas (C1)|중쇠뼈 치아돌기 양옆에서 뒤통수뼈관절융기 안쪽까지|머리의 지나친 돌림을 막는다
+목|덮개막|개막|Tectorial membrane|~Axis (C2);Occipital bone>Atlas (C1)|중쇠뼈몸통 뒤에서 뒤통수뼈 안쪽면까지. 뒤세로인대가 위로 이어진 것|척주관 안에서 치아돌기와 십자인대를 덮는다
+목|앞·뒤고리뒤통수막|전·후환추후두막|Anterior and posterior atlanto-occipital membranes|~Atlas (C1);Occipital bone|고리뼈 앞·뒤고리와 큰구멍 가장자리 사이|뒤막 아래로 척추동맥과 첫째 목신경이 지난다. 뒤통수 바로 아래를 깊게 찌르지 않는다
+등·허리|앞세로인대|전종인대|Anterior longitudinal ligament|Anterior longitudinal ligament>Vertebra *;Sacrum|척추뼈몸통 앞면을 따라 위로는 고리뼈·뒤통수뼈, 아래로는 엉치뼈까지|척주가 지나치게 뒤로 젖혀지는 것을 막는다
+등·허리|뒤세로인대|후종인대|Posterior longitudinal ligament|Posterior longitudinal ligament>Vertebra *;Sacrum|척추뼈몸통 뒷면(척주관 안쪽)을 따라 C2에서 엉치뼈까지|지나친 굽힘을 막는다. 허리에서 좁아져 원반이 뒤가쪽으로 잘 밀려 나온다
+등·허리|황색인대|황색인대|Ligamenta flava|Ligamenta flava>Vertebra *|이웃한 척추뼈고리판 사이|탄력섬유가 많아 노랗고, 굽혔던 척주가 펴지도록 돕는다
+등·허리|가시사이인대|극간인대|Interspinous ligaments|Interspinous ligaments>Vertebra *|이웃한 가시돌기 사이|척주 굽힘을 제한한다
+등·허리|가시끝인대|극상인대|Supraspinous ligament|Supraspinous ligament>Vertebra *;Sacrum|C7부터 엉치뼈 쪽까지 가시돌기 끝을 잇는다|척주 굽힘을 제한한다. 등 가운데 피부 바로 밑에서 만져진다
+등·허리|가로돌기사이인대|횡돌기간인대|Intertransverse ligaments|~Vertebra T*;Vertebra L*|이웃한 가로돌기 사이|반대쪽으로 옆굽힘하는 것을 제한한다. 허리에서 얇다
+가슴·배|부챗살갈비머리인대|방사늑골두인대|Radiate ligament of head of rib|Radiate ligament of head of rib>*rib;Vertebra T*|갈비뼈머리 앞에서 위아래 등뼈몸통과 그 사이 원반까지 부챗살처럼|갈비뼈머리를 척추에 고정한다
+가슴·배|갈비가로돌기인대|늑횡돌기인대|Costotransverse ligaments|Costotransverse ligament>*rib;Vertebra T*|갈비뼈목·결절과 등뼈 가로돌기 사이|갈비뼈를 가로돌기에 고정한다
+가슴·배|갈비머리관절속인대|관절내늑골두인대|Intra-articular ligament of head of rib|Intra-articular ligament of head of rib>*rib;Vertebra T*|갈비뼈머리 능선에서 척추사이원반까지|갈비머리관절을 위아래 두 칸으로 나눈다
+어깨|앞·뒤복장빗장인대|전·후흉쇄인대|Anterior and posterior sternoclavicular ligaments|Anterior sternoclavicular ligament;Posterior sternoclavicular ligament>Clavicle;Manubrium of sternum|빗장뼈 안쪽 끝과 복장뼈자루의 앞뒤|복장빗장관절이 앞뒤로 빠지지 않게 한다
+어깨|빗장사이인대|쇄골간인대|Interclavicular ligament|Interclavicular ligament>Clavicle;Manubrium of sternum|좌우 빗장뼈 안쪽 끝을 복장뼈 위로 잇는다|어깨가 지나치게 내려가는 것을 막는다
+어깨|갈비빗장인대|늑쇄인대|Costoclavicular ligament|~Clavicle;First rib>Manubrium of sternum|첫째 갈비뼈·갈비연골에서 빗장뼈 안쪽 끝 아래면까지|빗장뼈가 들리는 것을 제한하는 튼튼한 인대다
+어깨|봉우리빗장인대|견쇄인대|Acromioclavicular ligament|Acromioclavicular ligament>Clavicle;Scapula|어깨뼈 봉우리와 빗장뼈 바깥 끝|봉우리빗장관절이 앞뒤로 어긋나지 않게 한다
+어깨|부리빗장인대: 원뿔인대|오구쇄골인대, 원추인대|Conoid ligament|Conoid ligament>Clavicle;Scapula|부리돌기 뿌리에서 빗장뼈의 원뿔인대결절까지(안쪽 부분)|마름인대와 함께 빗장뼈가 위로 뜨는 것을 막는다
+어깨|부리빗장인대: 마름인대|오구쇄골인대, 능형인대|Trapezoid ligament|Trapezoid ligament>Clavicle;Scapula|부리돌기 위쪽에서 빗장뼈의 마름인대선까지(바깥쪽 부분)|어깨뼈의 무게를 빗장뼈에 매단다
+어깨|부리봉우리인대|오구견봉인대|Coraco-acromial ligament|~Scapula>Humerus|어깨뼈 부리돌기에서 봉우리까지|위팔뼈머리 위에 지붕을 만든다. 아래로 가시위근 힘줄이 지나 끼임이 잘 생긴다
+어깨|부리위팔인대|오구상완인대|Coracohumeral ligament|Coracohumeral ligament>Humerus;Scapula|부리돌기 뿌리에서 위팔뼈 큰결절·작은결절까지|어깨관절주머니 위쪽을 보강한다
+어깨|오목위팔인대(위·중간·아래)|관절상완인대|Glenohumeral ligaments|Superior glenohumeral ligament;Middle glenohumeral ligament;Inferior glenohumeral ligament>Humerus;Scapula|어깨뼈 관절오목 앞가장자리에서 위팔뼈 해부목·작은결절까지|어깨관절 앞쪽을 보강하고 앞으로 빠지는 것을 막는다
+어깨|위팔가로인대|상완횡인대|Transverse humeral ligament|Transverse humeral ligament>Humerus|위팔뼈 큰결절과 작은결절 사이|위팔두갈래근 긴갈래 힘줄을 결절사이고랑에 붙잡아 둔다
+어깨|위어깨가로인대|상견갑횡인대|Superior transverse scapular ligament|~Scapula|어깨뼈패임 위를 가로지른다|인대 아래로 어깨위신경, 위로 어깨위동맥이 지난다
+위팔|안쪽곁인대(자쪽곁인대)|내측(척측)측부인대|Ulnar collateral ligament of elbow|Ulnar collateral ligament>Humerus;Ulna|위팔뼈 안쪽위관절융기에서 자뼈 갈고리돌기·팔꿈치머리까지|팔꿈치가 바깥쪽으로 꺾이는 것(외반)을 막는다
+위팔|가쪽곁인대(노쪽곁인대)|외측(요측)측부인대|Radial collateral ligament of elbow|Radial collateral ligament>Humerus;Radius;Ulna|위팔뼈 가쪽위관절융기에서 노뼈머리띠인대까지|팔꿈치가 안쪽으로 꺾이는 것(내반)을 막는다
+아래팔|노뼈머리띠인대|요골윤상인대|Annular ligament of radius|Annular ligament of radius>Radius;Ulna|자뼈 노패임의 앞뒤 가장자리에 붙어 노뼈머리를 고리처럼 감싼다|아이 팔을 갑자기 당기면 노뼈머리가 빠질 수 있다
+아래팔|아래팔뼈사이막|전완골간막|Interosseous membrane of forearm|Interosseous membrane of forearm>Radius;Ulna|노뼈와 자뼈의 뼈사이모서리|두 뼈를 잇고 힘을 전달하며 깊은 근육이 붙는다
+손|손목 노쪽곁인대|요측수근측부인대|Radial collateral ligament of wrist|Radial collateral ligament of wrist joint>Radius;Scaphoid bone|노뼈붓돌기에서 손배뼈·큰마름뼈까지|손목이 새끼손가락 쪽으로 지나치게 꺾이는 것을 막는다
+손|손목 자쪽곁인대|척측수근측부인대|Ulnar collateral ligament of wrist|Ulnar collateral ligament of wrist joint>Ulna;Triquetrum bone;Pisiform bone|자뼈붓돌기에서 세모뼈·콩알뼈까지|손목이 엄지 쪽으로 지나치게 꺾이는 것을 막는다
+손|바닥쪽노손목인대|장측요수근인대|Palmar radiocarpal ligaments|Radioscaphocapitate ligament>Radius;Scaphoid bone;Capitate bone|노뼈 아래 끝 앞면에서 손목뼈 앞면까지. 그림은 그중 노손배알머리인대|손목 폄을 제한하고 손목뼈를 안정시킨다
+손|손등쪽노손목인대|배측요수근인대|Dorsal radiocarpal ligament|Dorsal radiocarpal ligament>Radius;Triquetrum bone;Lunate bone|노뼈 아래 끝 뒷면에서 세모뼈·반달뼈 뒷면까지|손목 굽힘을 제한한다
+손|자손목인대|척수근인대|Ulnocarpal ligaments|Ulnolunate ligament;Ulnotriquetral ligament;Ulnocapitate ligament;Dorsal ulnocarpal ligament>Ulna;Lunate bone;Triquetrum bone;Capitate bone|자뼈 아래 끝·관절원반과 반달뼈·세모뼈·알머리뼈 사이|삼각섬유연골복합체와 함께 새끼손가락 쪽 손목을 안정시킨다
+손|손목뼈사이인대|수근간인대|Intercarpal ligaments|Dorsal intercarpal ligaments;Dorsal scaphotriquetral ligament;Palmar scaphotriquetral ligament;Triquetrocapitate ligament;Scaphotrapeziotrapezoidal ligament;Radiate carpal ligament>Scaphoid bone;Lunate bone;Capitate bone;Hamate bone;Triquetrum bone|이웃한 손목뼈끼리 손등쪽·바닥쪽·뼈사이에서 잇는다|손목뼈 여덟 개가 한 덩어리로 움직이게 한다
+손|콩알손허리·콩알갈고리인대|두중수·두유구인대|Pisometacarpal and pisohamate ligaments|~Pisiform bone;Hamate bone;Fifth metacarpal bone|콩알뼈에서 다섯째 손허리뼈 바닥과 갈고리뼈 갈고리까지|자쪽손목굽힘근의 힘을 손으로 이어 준다
+손|손목손허리인대|수근중수인대|Carpometacarpal ligaments|Dorsal carpometacarpal ligaments;Palmar carpometacarpal ligaments>*metacarpal bone;Hamate bone;Capitate bone;Trapezoid bone;Trapezium bone|먼쪽 줄 손목뼈와 손허리뼈 바닥|손바닥의 뼈대를 단단히 고정한다
+손|손허리인대(손등쪽·바닥쪽·뼈사이)|중수인대|Metacarpal ligaments|Dorsal metacarpal ligaments;Palmar metacarpal ligaments;Interosseous metacarpal ligaments>*metacarpal bone|둘째~다섯째 손허리뼈 바닥끼리|손허리뼈 바닥을 묶는다
+손|깊은가로손허리인대|심횡중수인대|Deep transverse metacarpal ligament|Deep transverse metacarpal ligament>*metacarpal bone|둘째~다섯째 손허리뼈머리 사이|손바닥 너비를 유지한다
+손|손허리손가락 곁인대|중수지절 측부인대|Collateral ligaments of MCP joints|Collateral metacarpophalangeal ligaments>*metacarpal bone;Proximal phalanx of*hand|손허리뼈머리 양옆에서 첫마디뼈 바닥 양옆까지|굽히면 팽팽해져 손가락이 옆으로 벌어지지 않는다
+손|손가락뼈사이 곁인대·바닥쪽인대|지절간 측부·장측인대|Collateral and palmar ligaments of IP joints|Collateral interphalangeal ligaments of hand;Palmar interphalangeal ligaments>*phalanx of*hand|손가락 마디뼈 양옆과 바닥쪽|옆으로 꺾이는 것과 뒤로 젖혀지는 것을 막는다
+골반|엉덩허리인대|장요인대|Iliolumbar ligament|Iliolumbar ligament>Vertebra L5;Hip bone;Sacrum|L5(때로 L4) 가로돌기에서 엉덩뼈능선 뒤쪽까지|허리와 골반의 경계를 안정시킨다
+골반|앞엉치엉덩인대|전천장인대|Anterior sacro-iliac ligament|Anterior sacro-iliac ligament>Sacrum;Hip bone|엉치뼈 앞면과 엉덩뼈 앞쪽 사이|엉치엉덩관절 앞을 덮는 얇은 인대다
+골반|뼈사이엉치엉덩인대|골간천장인대|Interosseous sacro-iliac ligament|Interosseous sacro-iliac ligament>Sacrum;Hip bone|엉치뼈거친면과 엉덩뼈거친면 사이|엉치엉덩관절에서 가장 튼튼한 인대다
+골반|뒤엉치엉덩인대|후천장인대|Posterior sacro-iliac ligament|Posterior sacro-iliac ligament>Sacrum;Hip bone|뒤위·뒤아래엉덩뼈가시에서 엉치뼈 뒤쪽 능선까지|엉치뼈가 앞으로 기우는 움직임 등을 제한한다
+골반|엉치결절인대|천결절인대|Sacrotuberous ligament|Sacrotuberous ligament>Sacrum;Hip bone;Coccyx|엉치뼈·꼬리뼈·뒤엉덩뼈가시에서 궁둥뼈결절까지|엉치뼈 아래쪽이 뒤로 들리는 것을 막는다. 큰볼기근 일부가 붙는다
+골반|엉치가시인대|천극인대|Sacrospinous ligament|Sacrospinous ligament>Sacrum;Hip bone;Coccyx|엉치뼈·꼬리뼈 옆에서 궁둥뼈가시까지|큰·작은궁둥구멍을 나눈다. 가까이로 음부신경이 지난다
+골반|위·아래두덩인대|상·하치골인대|Superior and inferior pubic ligaments|Superior pubic ligament;Inferior pubic ligament>Hip bone;Pubic symphysis|좌우 두덩뼈의 위쪽과 아래쪽|두덩결합을 위아래에서 보강한다
+골반|샅고랑인대(고샅인대)|서혜인대|Inguinal ligament|Inguinal ligament>Hip bone|앞위엉덩뼈가시에서 두덩뼈결절까지|배바깥빗근 널힘줄의 아래 가장자리다. 아래로 넙다리신경·동맥·정맥이 지나므로 강하게 누르지 않는다
+골반|폐쇄막|폐쇄막|Obturator membrane|Obturator membrane>Hip bone|볼기뼈 폐쇄구멍의 가장자리|폐쇄구멍을 막고 위쪽 틈으로 폐쇄신경과 혈관이 지난다
+엉덩이|엉덩넙다리인대|장골대퇴인대|Iliofemoral ligament|Descending part of iliofemoral ligament;Transverse part of iliofemoral ligament>Femur;Hip bone|앞아래엉덩뼈가시와 절구 가장자리에서 넙다리뼈 돌기사이선까지|몸에서 가장 튼튼한 인대로 꼽힌다. 엉덩관절이 지나치게 펴지는 것을 막는다
+엉덩이|두덩넙다리인대|치골대퇴인대|Pubofemoral ligament|Pubofemoral ligament>Femur;Hip bone|두덩뼈 위가지·절구 아래쪽에서 넙다리뼈목 아래쪽까지|엉덩관절이 지나치게 벌어지는 것을 막는다
+엉덩이|궁둥넙다리인대|좌골대퇴인대|Ischiofemoral ligament|Ischiofemoral ligament>Femur;Hip bone|절구 뒤아래 궁둥뼈에서 넙다리뼈목·큰돌기 안쪽까지|엉덩관절의 안쪽돌림과 폄을 제한한다
+엉덩이|넙다리뼈머리인대|대퇴골두인대|Ligament of head of femur|Ligament of head of femur>Femur;Hip bone|넙다리뼈머리오목에서 절구가로인대·절구패임까지|속으로 넙다리뼈머리에 가는 작은 동맥이 지난다
+엉덩이|절구가로인대|관골구횡인대|Transverse acetabular ligament|Transverse acetabular ligament>Hip bone|절구패임을 가로지른다|절구테두리와 이어져 절구를 완성한다
+넓적다리|앞십자인대|전방십자인대(ACL)|Anterior cruciate ligament|Anterior cruciate ligament>Femur;Tibia|정강뼈 앞융기사이구역에서 넙다리뼈 가쪽관절융기의 안쪽면까지|정강뼈가 앞으로 밀리는 것을 막는다
+넓적다리|뒤십자인대|후방십자인대(PCL)|Posterior cruciate ligament|Posterior cruciate ligament>Femur;Tibia|정강뼈 뒤융기사이구역에서 넙다리뼈 안쪽관절융기의 가쪽면까지|정강뼈가 뒤로 밀리는 것을 막는다
+넓적다리|안쪽곁인대(정강쪽곁인대)|내측측부인대(MCL)|Tibial (medial) collateral ligament|Superficial part of tibial collateral ligament;Deep part of tibial collateral ligament>Femur;Tibia|넙다리뼈 안쪽위관절융기에서 정강뼈 안쪽면 위쪽까지|무릎이 안쪽으로 꺾이는 것(외반)을 막는다. 깊은 부분이 안쪽반달과 붙어 있다
+넓적다리|가쪽곁인대(종아리쪽곁인대)|외측측부인대(LCL)|Fibular (lateral) collateral ligament|Fibular collateral ligament>Femur;Fibula;Tibia|넙다리뼈 가쪽위관절융기에서 종아리뼈머리까지|무릎이 바깥쪽으로 꺾이는 것(내반)을 막는다. 가쪽반달과 붙어 있지 않다
+넓적다리|무릎인대|슬개인대|Patellar ligament|~Patella;Tibia>Femur|무릎뼈 끝에서 정강뼈거친면까지|넙다리네갈래근 힘줄이 이어진 것이다. 두드리면 무릎반사가 나온다
+넓적다리|안쪽·가쪽무릎뼈지지띠|내·외측슬개지대|Medial and lateral patellar retinacula|Medial patellar retinaculum;Lateral patellar retinaculum>Patella;Femur;Tibia|무릎뼈 양옆에서 정강뼈 위쪽 양옆까지. 안쪽·가쪽넓은근의 힘줄이 이어진다|무릎뼈가 옆으로 빠지지 않게 잡는다
+넓적다리|빗오금인대|사슬와인대|Oblique popliteal ligament|Oblique popliteal ligament>Femur;Tibia|반막근 힘줄에서 넙다리뼈 가쪽관절융기 뒤쪽까지|무릎 뒤쪽 관절주머니를 보강한다
+넓적다리|활꼴오금인대|궁상슬와인대|Arcuate popliteal ligament|Arcuate popliteal ligament>Femur;Tibia;Fibula|종아리뼈머리에서 오금근 힘줄 위를 지나 관절주머니 뒤까지|무릎 뒤가쪽을 안정시킨다
+넓적다리|오금종아리인대|슬와비골인대|Popliteofibular ligament|Popliteofibular ligament>Femur;Tibia;Fibula|오금근 힘줄에서 종아리뼈머리까지|무릎 뒤가쪽이 바깥으로 도는 것을 막는다
+넓적다리|무릎가로인대|슬횡인대|Transverse ligament of knee|Transverse ligament of knee;Medial meniscus;Lateral meniscus>Tibia|안쪽반달과 가쪽반달의 앞쪽 끝을 잇는다(그림에는 반달도 함께 표시)|두 반달이 함께 움직이게 한다
+종아리|앞·뒤종아리뼈머리인대|전·후비골두인대|Anterior and posterior ligaments of fibular head|Anterior ligament of fibular head;Posterior ligament of fibular head>Tibia;Fibula|종아리뼈머리 앞뒤에서 정강뼈 가쪽관절융기까지|몸쪽정강종아리관절을 보강한다
+종아리|종아리뼈사이막|하퇴골간막|Interosseous membrane of leg|Interosseous membrane of leg>Tibia;Fibula|정강뼈와 종아리뼈의 뼈사이모서리|두 뼈를 잇고 종아리 앞과 뒤를 나눈다
+발|앞정강종아리인대|전경비인대|Anterior tibiofibular ligament|Anterior tibiofibular ligament>Tibia;Fibula;Talus|정강뼈와 종아리뼈 아래 끝의 앞쪽|발목이 바깥으로 심하게 돌아갈 때 다친다(높은 발목 염좌)
+발|뒤정강종아리인대|후경비인대|Posterior tibiofibular ligament|Posterior tibiofibular ligament;Transverse tibiofibular ligament>Tibia;Fibula;Talus|정강뼈와 종아리뼈 아래 끝의 뒤쪽|발목 틀의 뒤쪽을 고정한다
+발|앞목말종아리인대|전거비인대(ATFL)|Anterior talofibular ligament|~Fibula;Talus>Tibia;Calcaneus|바깥복사 앞쪽에서 목말뼈목까지|발목을 안으로 삐었을 때 가장 흔히 다치는 인대다
+발|발꿈치종아리인대|종비인대(CFL)|Calcaneofibular ligament|~Fibula;Calcaneus>Tibia;Talus|바깥복사 끝에서 발꿈치뼈 가쪽면까지|앞목말종아리인대 다음으로 흔히 다친다
+발|뒤목말종아리인대|후거비인대(PTFL)|Posterior talofibular ligament|~Fibula;Talus>Tibia;Calcaneus|바깥복사오목에서 목말뼈 뒤돌기까지|발목 바깥쪽 세 인대 중 가장 튼튼하다
+발|세모인대(안쪽인대)|삼각인대|Deltoid (medial) ligament|Posterior tibiotalar ligament;Tibiocalcaneal ligament;Tibionavicular ligament>Tibia;Talus;Calcaneus;Navicular bone|안쪽복사에서 목말뼈·발꿈치뼈·발배뼈까지 부채꼴로 퍼진다|발목이 바깥으로 꺾이는 것(가쪽번짐)을 막는다. 매우 튼튼하다
+발|목말발꿈치인대(뼈사이·가쪽·안쪽)|거종인대|Talocalcaneal ligaments|Talocalcaneal interosseous ligament;Lateral talocalcaneal ligament;Medial talocalcaneal ligament;Posterior talocalcaneal ligament;Anterior talocalcaneal ligament>Talus;Calcaneus|목말뼈와 발꿈치뼈 사이|목말밑관절을 안정시킨다
+발|바닥쪽발꿈치발배인대(스프링인대)|저측종주인대|Plantar calcaneonavicular (spring) ligament|~Calcaneus;Navicular bone>Talus|발꿈치뼈의 목말받침돌기에서 발배뼈 아래면까지|목말뼈머리를 떠받쳐 발 안쪽 세로활을 유지한다
+발|갈림인대|이분인대|Bifurcate ligament|Calcaneonavicular ligament;Calcaneocuboid ligament>Calcaneus;Navicular bone;Cuboid bone|발꿈치뼈 앞쪽 윗면에서 발배뼈와 입방뼈로 Y자로 갈라진다|발등 바깥쪽을 안정시키며 발목을 삘 때 함께 다칠 수 있다
+발|긴발바닥인대|장족저인대|Long plantar ligament|Long plantar ligament>Calcaneus;Cuboid bone;*metatarsal bone|발꿈치뼈 바닥에서 입방뼈와 둘째~다섯째 발허리뼈 바닥까지|발 바깥쪽 세로활을 유지한다
+발|바닥쪽발꿈치입방인대|저측종입방인대, 단족저인대|Plantar calcaneocuboid (short plantar) ligament|Plantar calcaneocuboid ligament>Calcaneus;Cuboid bone|발꿈치뼈 바닥 앞쪽에서 입방뼈 바닥까지. 긴발바닥인대보다 깊다|발 바깥쪽 세로활을 돕는다
+발|목말발배인대|거주인대|Talonavicular ligament|Talonavicular ligament>Talus;Navicular bone|목말뼈목에서 발배뼈 윗면까지|발등쪽에서 목말발배관절을 덮는다
+발|쐐기뼈·발배뼈·입방뼈 사이 인대|설주·설간·설입방인대|Cuneonavicular, intercuneiform and cuneocuboid ligaments|*cuneonavicular ligaments;*ntercuneiform *igaments;*uneocuboid*ligament>Navicular bone;*cuneiform bone;Cuboid bone|발배뼈·쐐기뼈·입방뼈의 발등쪽, 바닥쪽, 뼈사이|발의 가로활을 유지한다
+발|발목발허리인대|족근중족인대|Tarsometatarsal ligaments|Dorsal tarsometatarsal ligaments;Plantar tarsometatarsal ligaments;Cuneometatarsal interosseous ligaments>*metatarsal bone;*cuneiform bone;Cuboid bone|쐐기뼈·입방뼈와 발허리뼈 바닥. 안쪽쐐기뼈와 둘째 발허리뼈 사이가 리스프랑인대다|발 중간 부분을 고정한다
+발|발허리인대|중족인대|Metatarsal ligaments|Dorsal metatarsal ligaments;Plantar metatarsal ligaments;Metatarsal interosseous ligaments>*metatarsal bone|이웃한 발허리뼈 바닥끼리|발허리뼈 바닥을 묶는다
+발|깊은가로발허리인대|심횡중족인대|Deep transverse metatarsal ligament|Deep transverse metatarsal ligament>*metatarsal bone|다섯 발허리뼈머리 사이|발 앞부분이 벌어지는 것을 막는다. 근처에서 신경이 눌리면 발바닥 앞쪽이 아프다(지간신경종)
+발|발허리발가락 곁인대·바닥쪽인대|중족지절 측부·저측인대|Collateral and plantar ligaments of MTP joints|Collateral metatarsophalangeal ligaments;Plantar metatarsophalangeal ligaments>*metatarsal bone;Proximal phalanx of*foot|발허리뼈머리 양옆·바닥과 첫마디뼈 바닥|발가락이 옆이나 위로 지나치게 꺾이는 것을 막는다
+발|발가락뼈사이 곁인대·바닥쪽인대|지절간 측부·저측인대|Collateral and plantar ligaments of IP joints of foot|Collateral interphalangeal ligaments of foot;Plantar interphalangeal ligaments>*phalanx of*foot|발가락 마디뼈 양옆과 바닥|발가락 마디가 옆으로 꺾이는 것을 막는다
+손|굽힘근지지띠|굴근지대, 횡수근인대|Flexor retinaculum of wrist|Flexor retinaculum of wrist>Scaphoid bone;Trapezium bone;Pisiform bone;Hamate bone|손배뼈·큰마름뼈에서 콩알뼈·갈고리뼈까지 손목 앞을 가로지른다|손목굴(수근관)의 지붕이다. 밑으로 정중신경과 굽힘근 힘줄이 지나므로 오래 누르지 않는다
+손|폄근지지띠|신근지대|Extensor retinaculum of wrist|Extensor retinaculum of wrist>Radius;Ulna|노뼈 아래쪽 가쪽에서 세모뼈·콩알뼈까지 손목 뒤를 가로지른다|폄근 힘줄이 들뜨지 않게 6칸으로 나누어 잡는다
+손|손바닥널힘줄|수장건막|Palmar aponeurosis|Palmar aponeurosis>*metacarpal bone|굽힘근지지띠·긴손바닥근 힘줄에서 손가락 바닥 쪽까지|손바닥 피부를 고정하고 깊은 구조를 보호한다. 엄밀히는 인대가 아니라 널힘줄이다
+등·허리|등허리근막|흉요근막|Thoracolumbar fascia|*layer of thoracolumbar fascia>Sacrum;Vertebra L*|등·허리뼈 가시돌기와 가로돌기, 엉치뼈, 엉덩뼈능선|척주세움근과 허리네모근을 감싼다. 넓은등근과 배가로근이 붙는다. 인대가 아니라 근막이다
+넓적다리|엉덩정강근막띠|장경인대|Iliotibial tract|Iliotibial tract>Hip bone;Femur;Tibia|엉덩뼈능선에서 정강뼈 가쪽관절융기(거디결절)까지|엉덩관절과 무릎을 가쪽에서 안정시킨다. 이름과 달리 인대가 아니라 두꺼운 근막이다
+발|발꿈치힘줄(아킬레스힘줄)|종골건|Calcaneal (Achilles) tendon|Calcaneal tendon>Calcaneus|장딴지근과 가자미근에서 발꿈치뼈융기까지|몸에서 가장 굵고 튼튼한 힘줄이다. 인대가 아니라 힘줄이다
+발|발바닥널힘줄|족저근막|Plantar aponeurosis|Plantar aponeurosis>Calcaneus;*metatarsal bone|발꿈치뼈융기 안쪽에서 다섯 발가락까지|발 세로활을 받친다. 발꿈치 쪽 염증이 족저근막염이다
+발|발목 폄근지지띠(위·아래)|족관절 신근지대|Extensor retinacula of ankle|Superior extensor retinaculum of ankle;Inferior extensor retinaculum of ankle>Tibia;Fibula;Calcaneus|위: 정강뼈와 종아리뼈 앞. 아래: 발꿈치뼈에서 안쪽복사·발바닥널힘줄까지|발목 앞을 지나는 폄근 힘줄을 잡는다
+발|발목 굽힘근지지띠|족관절 굴근지대|Flexor retinaculum of ankle|Flexor retinaculum of ankle>Tibia;Calcaneus|안쪽복사에서 발꿈치뼈 안쪽까지|발목굴(족근관)의 지붕이다. 밑으로 정강신경과 뒤정강동맥이 지난다
+발|종아리근지지띠(위·아래)|비골근지대|Fibular retinacula|Superior fibular retinaculum;Inferior fibular retinaculum>Fibula;Calcaneus|바깥복사와 발꿈치뼈 가쪽면|긴·짧은종아리근 힘줄을 바깥복사 뒤에 잡아 둔다

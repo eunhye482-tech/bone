@@ -1,0 +1,186 @@
+# region|한글|옛용어|English|mesh|이는곳|닿는곳|신경|작용
+머리|뒤통수이마근|후두전두근|Occipitofrontalis|Frontalis muscle;Occipitalis muscle;Epicranial aponeurosis|이마힘살: 머리덮개널힘줄. 뒤통수힘살: 뒤통수뼈 위목덜미선·관자뼈 꼭지 부분|이마힘살: 눈썹 부위 피부. 뒤통수힘살: 머리덮개널힘줄|얼굴신경(CN VII)|눈썹을 올리고 이마에 가로 주름을 만든다. 머리덮개를 앞뒤로 움직인다
+머리|관자마루근|측두두정근|Temporoparietalis|Temporoparietalis muscle|귀 위의 관자 근막|머리덮개널힘줄|얼굴신경(CN VII)|귀 위 머리덮개를 당긴다
+머리|눈둘레근|안륜근|Orbicularis oculi|*part of orbicularis oculi|눈확 안쪽 가장자리, 안쪽눈꺼풀인대, 눈물뼈|눈 둘레 피부와 눈꺼풀|얼굴신경(CN VII)|눈을 감는다
+머리|눈썹주름근|추미근|Corrugator supercilii|Corrugator supercilii|이마뼈 눈썹활 안쪽 끝|눈썹 가운데 부분 피부|얼굴신경(CN VII)|눈썹을 안쪽 아래로 모아 미간에 세로 주름을 만든다
+머리|눈살근|비근근|Procerus|Procerus muscle|코뼈와 가쪽코연골의 근막|두 눈썹 사이 이마 피부|얼굴신경(CN VII)|미간을 끌어내려 콧등에 가로 주름을 만든다
+머리|코근|비근(鼻筋)|Nasalis|Nasalis muscle|위턱뼈 송곳니·앞니 위쪽|콧등 널힘줄, 콧방울연골|얼굴신경(CN VII)|콧구멍을 좁히거나 넓힌다
+머리|코중격내림근|비중격하체근|Depressor septi nasi|Depressor septi nasi|위턱뼈 앞니오목|코중격 아래쪽|얼굴신경(CN VII)|코중격을 아래로 당긴다
+머리|위입술콧방울올림근|상순비익거근|Levator labii superioris alaeque nasi|Levator nasolabialis|위턱뼈 이마돌기|콧방울과 윗입술 피부|얼굴신경(CN VII)|윗입술과 콧방울을 올린다
+머리|위입술올림근|상순거근|Levator labii superioris|Levator labii superioris|눈확아래 가장자리(위턱뼈·광대뼈)|윗입술 피부와 근육|얼굴신경(CN VII)|윗입술을 올린다
+머리|작은광대근|소관골근|Zygomaticus minor|Zygomaticus minor muscle|광대뼈 앞쪽|윗입술|얼굴신경(CN VII)|윗입술을 올린다
+머리|큰광대근|대관골근|Zygomaticus major|Zygomaticus major muscle|광대뼈 가쪽면|입꼬리|얼굴신경(CN VII)|입꼬리를 위가쪽으로 당겨 웃는 표정을 만든다
+머리|입꼬리올림근|구각거근|Levator anguli oris|Levator anguli oris|위턱뼈 송곳니오목(눈확아래구멍 밑)|입꼬리|얼굴신경(CN VII)|입꼬리를 올린다
+머리|입꼬리당김근|소근|Risorius|Risorius muscle|깨물근·귀밑샘 근막|입꼬리|얼굴신경(CN VII)|입꼬리를 옆으로 당긴다
+머리|입꼬리내림근|구각하체근|Depressor anguli oris|Depressor anguli oris|아래턱뼈 빗선|입꼬리|얼굴신경(CN VII)|입꼬리를 내린다
+머리|아랫입술내림근|하순하체근|Depressor labii inferioris|Depressor labii inferioris|아래턱뼈 빗선 앞쪽|아랫입술 피부|얼굴신경(CN VII)|아랫입술을 내린다
+머리|턱끝근|이근(頤筋)|Mentalis|Mentalis muscle|아래턱뼈 앞니오목|턱끝 피부|얼굴신경(CN VII)|턱끝 피부를 올리고 아랫입술을 내민다
+머리|입둘레근|구륜근|Orbicularis oris|Orbicularis oris muscle|위턱뼈·아래턱뼈의 앞니 부근과 입꼬리의 근육들|입술 피부와 점막|얼굴신경(CN VII)|입을 다물고 입술을 내민다
+머리|볼근|협근|Buccinator|Bucinator|위턱뼈·아래턱뼈 어금니 부위 이틀돌기, 날개아래턱솔기|입꼬리와 입둘레근|얼굴신경(CN VII)|볼을 치아에 붙여 음식을 밀고, 바람을 내분다
+머리|깨물근|교근|Masseter|*part of masseter|광대활|아래턱뼈가지 가쪽면과 턱뼈각|삼차신경 아래턱신경(CN V3)|턱을 올려 다문다. 얕은 부분은 턱을 앞으로 내밀기도 돕는다
+머리|관자근|측두근|Temporalis|Temporalis muscle|머리뼈 옆 관자우묵|아래턱뼈 근육돌기|삼차신경 아래턱신경(CN V3)|턱을 올려 다문다. 뒤쪽 섬유는 턱을 뒤로 당긴다
+머리|가쪽날개근|외측익돌근|Lateral pterygoid|*head of lateral pterygoid muscle|나비뼈 큰날개 아래면, 가쪽날개판 가쪽면|아래턱뼈목의 날개근오목, 턱관절 주머니와 원반|삼차신경 아래턱신경(CN V3)|턱을 앞으로 내밀고 입을 벌린다. 한쪽만 쓰면 반대쪽으로 턱이 간다
+머리|안쪽날개근|내측익돌근|Medial pterygoid|Medial pterygoid muscle|가쪽날개판 안쪽면, 위턱뼈결절|턱뼈각 안쪽면|삼차신경 아래턱신경(CN V3)|턱을 올려 다문다. 턱을 앞과 반대쪽 옆으로 움직이기를 돕는다
+머리|귓바퀴근(앞·위·뒤)|전·상·후이개근|Auricular muscles|~Temporal bone|관자 근막, 머리덮개널힘줄, 관자뼈 꼭지돌기|귓바퀴|얼굴신경(CN VII)|귓바퀴를 앞·위·뒤로 당기지만 사람에서는 거의 움직임이 없다
+머리|위눈꺼풀올림근|상안검거근|Levator palpebrae superioris|Levator palpebrae superioris|나비뼈 작은날개(시각신경관 위)|위눈꺼풀 피부와 눈꺼풀판|눈돌림신경(CN III)|위눈꺼풀을 올린다
+머리|눈의 곧은근 4개|외안근: 직근|Rectus muscles of eye|Superior rectus muscle;Inferior rectus muscle;Medial rectus muscle;Lateral rectus muscle|눈확 끝의 온힘줄고리|안구 앞쪽 공막의 위·아래·안쪽·가쪽|위·아래·안쪽곧은근: 눈돌림신경(CN III). 가쪽곧은근: 갓돌림신경(CN VI)|위곧은근은 위로, 아래곧은근은 아래로, 안쪽곧은근은 안으로, 가쪽곧은근은 바깥으로 눈을 돌린다
+머리|눈의 빗근 2개|외안근: 사근|Oblique muscles of eye|Superior oblique muscle;Inferior oblique muscle|위빗근: 나비뼈몸통. 아래빗근: 눈확 바닥 앞안쪽(위턱뼈)|안구 뒤가쪽 공막. 위빗근은 도르래를 돌아 붙는다|위빗근: 도르래신경(CN IV). 아래빗근: 눈돌림신경(CN III)|위빗근은 눈을 아래가쪽으로, 아래빗근은 위가쪽으로 돌리는 데 관여한다
+머리|혀의 바깥근육|설외근(이설근·설골설근·경돌설근·구개설근)|Extrinsic tongue muscles|Genioglossus muscle;Hyoglossus muscle|턱끝혀근: 아래턱뼈 턱끝가시. 목뿔혀근: 목뿔뼈. 붓혀근: 관자뼈 붓돌기. 입천장혀근: 물렁입천장. 그림은 턱끝혀근과 목뿔혀근|혀|혀밑신경(CN XII). 입천장혀근만 미주신경(CN X)|턱끝혀근은 혀를 내밀고, 목뿔혀근은 내리고, 붓혀근은 뒤위로 당기고, 입천장혀근은 혀뿌리를 올린다
+머리|혀의 속근육|설내근(종설근·횡설근·수직설근)|Intrinsic tongue muscles|~~Mandible;Hyoid bone|혀 속(위·아래세로근, 가로근, 수직근)|혀 속|혀밑신경(CN XII)|혀의 모양을 바꾼다
+머리|물렁입천장 근육|연구개근(구개범장근·구개범거근·구개수근)|Muscles of soft palate|~~Palatine bone;Sphenoid bone|입천장긴장근: 나비뼈·귀관. 입천장올림근: 관자뼈 바위 부분·귀관. 목젖근: 입천장뼈 뒤코가시|입천장널힘줄과 물렁입천장|입천장긴장근: 아래턱신경(CN V3). 나머지: 미주신경(CN X)|삼킬 때 물렁입천장을 팽팽하게 하고 올려 코안을 막는다
+목|넓은목근|광경근|Platysma|Platysma|가슴 위쪽과 어깨의 피부밑조직·근막|아래턱뼈 아래모서리, 아래쪽 얼굴 피부|얼굴신경(CN VII) 목가지|목 피부를 팽팽하게 하고 입꼬리와 아랫입술을 내린다
+목|목빗근|흉쇄유돌근|Sternocleidomastoid|Sternocleidomastoid muscle|복장뼈자루, 빗장뼈 안쪽 1/3|관자뼈 꼭지돌기, 뒤통수뼈 위목덜미선|더부신경(CN XI), 감각은 C2~C3|한쪽: 같은 쪽으로 기울이고 반대쪽으로 얼굴을 돌린다. 양쪽: 목을 굽힌다. 안쪽 깊은 곳에 목동맥과 미주신경이 지난다
+목|두힘살근|악이복근|Digastric|*belly of digastric muscle;Intermediate tendon of digastric muscle|뒤힘살: 관자뼈 꼭지패임. 앞힘살: 아래턱뼈 두힘살근오목|중간힘줄이 목뿔뼈에 고리로 붙는다|앞힘살: 아래턱신경(CN V3). 뒤힘살: 얼굴신경(CN VII)|턱을 내리고 목뿔뼈를 올린다
+목|붓목뿔근|경돌설골근|Stylohyoid|Stylohyoid muscle|관자뼈 붓돌기|목뿔뼈|얼굴신경(CN VII)|목뿔뼈를 위뒤로 당긴다
+목|턱목뿔근|악설골근|Mylohyoid|Mylohyoid muscle|아래턱뼈 안쪽 턱목뿔근선|목뿔뼈와 가운데 솔기|아래턱신경(CN V3)의 턱목뿔근신경|입바닥과 목뿔뼈를 올리고 턱을 내린다
+목|턱끝목뿔근|이설골근|Geniohyoid|Geniohyoid muscle|아래턱뼈 아래턱끝가시|목뿔뼈|C1(혀밑신경을 따라감)|목뿔뼈를 앞위로 당기고 턱을 내린다
+목|복장목뿔근|흉골설골근|Sternohyoid|Sternohyoid muscle|복장뼈자루 뒤, 빗장뼈 안쪽 끝|목뿔뼈|목신경고리(C1~C3)|목뿔뼈를 내린다
+목|어깨목뿔근|견갑설골근|Omohyoid|Omohyoid muscle|어깨뼈 위모서리(어깨뼈패임 가까이)|목뿔뼈|목신경고리(C1~C3)|목뿔뼈를 내린다
+목|복장방패근|흉골갑상근|Sternothyroid|Sternothyroid muscle|복장뼈자루 뒤, 첫째 갈비연골|방패연골|목신경고리(C1~C3)|후두를 내린다
+목|방패목뿔근|갑상설골근|Thyrohyoid|Thyrohyoid muscle|방패연골|목뿔뼈|C1(혀밑신경을 따라감)|목뿔뼈를 내리거나 후두를 올린다
+목|앞목갈비근|전사각근|Scalenus anterior|Scalenus anterior muscle|C3~C6 가로돌기 앞결절|첫째 갈비뼈|C4~C6 앞가지|첫째 갈비뼈를 올리고 목을 굽히거나 옆으로 기울인다. 중간목갈비근과의 틈으로 팔신경얼기가 지난다
+목|중간목갈비근|중사각근|Scalenus medius|Scalenus medius muscle|C2~C7 가로돌기 뒤결절|첫째 갈비뼈|C3~C8 앞가지|첫째 갈비뼈를 올리고 목을 옆으로 기울인다
+목|뒤목갈비근|후사각근|Scalenus posterior|Scalenus posterior muscle|C4~C6 가로돌기 뒤결절|둘째 갈비뼈|C6~C8 앞가지|둘째 갈비뼈를 올리고 목을 옆으로 기울인다
+목|긴목근|경장근|Longus colli|Longus colli muscle|C3~T3 척추뼈몸통과 가로돌기 앞|고리뼈 앞결절, C2~C6 척추뼈몸통과 가로돌기|C2~C6 앞가지|목을 굽히고 앞에서 안정시킨다
+목|긴머리근|두장근|Longus capitis|Longus capitis muscle|C3~C6 가로돌기 앞결절|뒤통수뼈 바닥 부분|C1~C3 앞가지|머리를 굽힌다
+목|앞머리곧은근|전두직근|Rectus capitis anterior|Rectus anterior capitis muscle|고리뼈 가쪽덩이|뒤통수뼈 바닥 부분|C1~C2 앞가지|머리를 굽힌다
+목|가쪽머리곧은근|외측두직근|Rectus capitis lateralis|Rectus lateralis capitis muscle|고리뼈 가로돌기|뒤통수뼈 목정맥돌기|C1~C2 앞가지|머리를 옆으로 기울이고 안정시킨다
+목|큰뒤머리곧은근|대후두직근|Rectus capitis posterior major|Rectus posterior major capitis muscle|중쇠뼈(C2) 가시돌기|뒤통수뼈 아래목덜미선 가쪽|뒤통수밑신경(C1 뒤가지)|머리를 펴고 같은 쪽으로 돌린다
+목|작은뒤머리곧은근|소후두직근|Rectus capitis posterior minor|Rectus posterior minor capitis muscle|고리뼈(C1) 뒤결절|뒤통수뼈 아래목덜미선 안쪽|뒤통수밑신경(C1 뒤가지)|머리를 편다
+목|위머리빗근|상두사근|Obliquus capitis superior|Obliquus superior capitis muscle|고리뼈(C1) 가로돌기|뒤통수뼈 위·아래목덜미선 사이|뒤통수밑신경(C1 뒤가지)|머리를 펴고 같은 쪽으로 기울인다
+목|아래머리빗근|하두사근|Obliquus capitis inferior|Obliquus inferior capitis muscle|중쇠뼈(C2) 가시돌기|고리뼈(C1) 가로돌기|뒤통수밑신경(C1 뒤가지)|얼굴을 같은 쪽으로 돌린다. 뒤머리곧은근·위머리빗근과 만드는 삼각 안에 척추동맥이 지난다
+목|인두 근육|인두근(인두수축근 등)|Pharyngeal muscles|*pharyngeal constrictor;Stylopharyngeus muscle;Palatopharyngeus muscle|머리뼈바닥, 아래턱뼈, 목뿔뼈, 후두연골, 붓돌기, 입천장|인두 뒤 가운데 솔기와 인두벽|대부분 미주신경(CN X). 붓인두근은 혀인두신경(CN IX)|음식을 식도로 내려보내고 인두를 올린다
+목|후두 근육|후두근(윤상갑상근 등)|Laryngeal muscles|*cricothyroid muscle;*crico-arytenoid muscle;*arytenoid muscle|반지연골, 방패연골, 모뿔연골|방패연골, 모뿔연골, 후두덮개|미주신경(CN X)의 되돌이후두신경. 반지방패근은 위후두신경 바깥가지|성대를 벌리고 모으고 팽팽하게 하여 숨과 목소리를 조절한다
+등·허리|등세모근|승모근|Trapezius|*part of trapezius muscle|뒤통수뼈, 목덜미인대, C7~T12 가시돌기|빗장뼈 바깥 1/3, 어깨뼈 봉우리와 가시|더부신경(CN XI), 감각은 C3~C4|위쪽: 어깨 올림. 중간: 어깨뼈 뒤당김. 아래쪽: 어깨 내림. 위·아래가 함께 어깨뼈를 위쪽으로 돌림
+등·허리|넓은등근|광배근|Latissimus dorsi|Latissimus dorsi muscle|T7~L5 가시돌기, 등허리근막, 엉덩뼈능선, 아래쪽 갈비뼈 3~4개|위팔뼈 결절사이고랑 바닥|가슴등신경(C6~C8)|팔을 펴고 모으고 안쪽으로 돌린다
+등·허리|어깨올림근|견갑거근|Levator scapulae|Levator scapulae|C1~C4 가로돌기|어깨뼈 위각과 안쪽모서리 위쪽|C3~C4, 등쪽어깨신경(C5)|어깨뼈를 올리고 아래쪽으로 돌린다. 목을 같은 쪽으로 기울인다
+등·허리|작은마름근|소능형근|Rhomboid minor|Rhomboid minor muscle|목덜미인대 아래쪽, C7~T1 가시돌기|어깨뼈가시 안쪽 끝 높이의 안쪽모서리|등쪽어깨신경(C4~C5)|어깨뼈를 뒤로 당기고 올리며 아래쪽으로 돌린다
+등·허리|큰마름근|대능형근|Rhomboid major|Rhomboid major muscle|T2~T5 가시돌기|어깨뼈 안쪽모서리(가시 아래에서 아래각까지)|등쪽어깨신경(C4~C5)|어깨뼈를 뒤로 당기고 올리며 아래쪽으로 돌린다
+등·허리|위뒤톱니근|상후거근|Serratus posterior superior|Serratus posterior superior muscle|목덜미인대, C7~T3 가시돌기|2~5번 갈비뼈 위모서리|2~5번 갈비사이신경|갈비뼈를 올린다(들숨을 돕는 것으로 알려짐)
+등·허리|아래뒤톱니근|하후거근|Serratus posterior inferior|Serratus posterior inferior muscle|T11~L2 가시돌기|9~12번 갈비뼈 아래모서리|T9~T12 앞가지|갈비뼈를 내린다(날숨을 돕는 것으로 알려짐)
+등·허리|머리널판근|두판상근|Splenius capitis|Splenius capitis muscle|목덜미인대 아래쪽, C7~T3(T4) 가시돌기|관자뼈 꼭지돌기, 뒤통수뼈 위목덜미선 가쪽|목신경 뒤가지|머리를 펴고 같은 쪽으로 돌린다
+등·허리|목널판근|경판상근|Splenius cervicis|Splenius colli muscle|T3~T6 가시돌기|C1~C3 가로돌기|목신경 뒤가지|목을 펴고 같은 쪽으로 돌린다
+등·허리|엉덩갈비근|장늑근|Iliocostalis|Iliocostalis*|엉치뼈·엉덩뼈능선의 널힘줄, 갈비뼈각|갈비뼈각, C4~C6 가로돌기|척수신경 뒤가지|척주세움근의 가장 바깥 기둥. 양쪽: 척주를 편다. 한쪽: 옆으로 기울인다
+등·허리|가장긴근|최장근|Longissimus|Longissimus*|엉치뼈·허리뼈의 널힘줄, 등뼈와 목뼈 아래쪽 가로돌기|갈비뼈, 등뼈·목뼈 가로돌기, 꼭지돌기(머리가장긴근)|척수신경 뒤가지|척주세움근의 가운데 기둥. 척주와 머리를 펴고 옆으로 기울인다
+등·허리|가시근|극근|Spinalis|Spinalis*|허리 위쪽·등 아래쪽·목 아래쪽 가시돌기|위쪽 등뼈와 목뼈의 가시돌기|척수신경 뒤가지|척주세움근의 가장 안쪽 기둥. 척주를 편다
+등·허리|반가시근|반극근|Semispinalis|Semispinalis*|C4~T12 가로돌기(목 아래쪽은 관절돌기)|몇 마디 위의 가시돌기. 머리반가시근은 뒤통수뼈 목덜미선 사이. 그림은 등·목반가시근|척수신경 뒤가지|머리와 목, 등을 펴고 반대쪽으로 돌린다
+등·허리|뭇갈래근|다열근|Multifidus|Multifidus*|엉치뼈 뒷면, 허리뼈 꼭지돌기, 등뼈 가로돌기, C4~C7 관절돌기|2~4마디 위의 가시돌기|척수신경 뒤가지|척추 마디를 안정시킨다. 허리에서 특히 두껍다
+등·허리|돌림근|회선근|Rotatores|Rotatores|등뼈 가로돌기|한두 마디 위 척추뼈의 가시돌기 뿌리·고리판|척수신경 뒤가지|척추 마디를 안정시키고 돌림과 폄을 돕는다. 등에서 가장 뚜렷하다
+등·허리|가시사이근|극간근|Interspinales|Interspinales*|아래 척추뼈 가시돌기|위 척추뼈 가시돌기|척수신경 뒤가지|척주의 폄을 돕는다. 목과 허리에서 뚜렷하다
+등·허리|가로돌기사이근|횡돌기간근|Intertransversarii|*intertransversarii lumborum muscles|아래 척추뼈 가로돌기|위 척추뼈 가로돌기. 그림은 허리 부분|척수신경 앞가지와 뒤가지|옆굽힘을 돕고 척주를 안정시킨다
+등·허리|갈비올림근|늑골거근|Levatores costarum|Levatores*costarum|C7~T11 가로돌기|바로 아래(또는 두 번째 아래) 갈비뼈|척수신경 뒤가지|갈비뼈를 올린다
+등·허리|허리네모근|요방형근|Quadratus lumborum|Quadratus lumborum muscle|엉덩뼈능선 뒤쪽, 엉덩허리인대|12번 갈비뼈, L1~L4 가로돌기|T12~L4 앞가지|허리를 옆으로 기울이고 12번 갈비뼈를 고정한다
+가슴·배|큰가슴근|대흉근|Pectoralis major|*pectoralis major muscle*|빗장뼈 안쪽 절반, 복장뼈, 1~6번(7번) 갈비연골, 배바깥빗근 널힘줄|위팔뼈 큰결절능선(결절사이고랑 가쪽)|안쪽·가쪽가슴근신경(C5~T1)|팔을 모으고 안쪽으로 돌린다. 빗장 부분은 팔을 굽힌다
+가슴·배|작은가슴근|소흉근|Pectoralis minor|Pectoralis minor muscle|3~5번 갈비뼈|어깨뼈 부리돌기|안쪽가슴근신경(C8~T1)이 주로, 가쪽가슴근신경의 가지도|어깨뼈를 앞아래로 당긴다. 밑으로 팔신경얼기와 겨드랑혈관이 지난다
+가슴·배|빗장밑근|쇄골하근|Subclavius|Subclavius muscle|첫째 갈비뼈와 갈비연골|빗장뼈 가운데 아래면|빗장밑근신경(C5~C6)|빗장뼈를 내리고 고정한다
+가슴·배|앞톱니근|전거근|Serratus anterior|Serratus anterior muscle|1~8번(9번) 갈비뼈 바깥면|어깨뼈 안쪽모서리 앞면|긴가슴신경(C5~C7)|어깨뼈를 앞으로 내밀고 위쪽으로 돌린다. 마비되면 날개어깨뼈가 된다
+가슴·배|바깥갈비사이근|외늑간근|External intercostals|External intercostal muscles|위 갈비뼈 아래모서리|아래 갈비뼈 위모서리|갈비사이신경|갈비뼈를 올린다(들숨)
+가슴·배|속갈비사이근|내늑간근|Internal intercostals|Internal intercostal muscles|갈비뼈 위모서리와 갈비연골|바로 위 갈비뼈 아래모서리|갈비사이신경|갈비뼈를 내린다(힘주어 내쉴 때). 연골 사이 부분은 들숨을 돕는다
+가슴·배|맨속갈비사이근|최내늑간근|Innermost intercostals|Innermost intercostal muscles|갈비뼈 안쪽면|이웃한 갈비뼈 안쪽면. 갈비사이신경과 혈관보다 깊다|갈비사이신경|속갈비사이근과 비슷하게 작용한다
+가슴·배|갈비밑근|늑하근|Subcostales|~Sixth rib;Seventh rib;Eighth rib;Ninth rib;Tenth rib;Eleventh rib|아래쪽 갈비뼈각 가까운 안쪽면|두세 번째 아래 갈비뼈 안쪽면|갈비사이신경|갈비뼈를 내리는 것을 돕는다
+가슴·배|가슴가로근|흉횡근|Transversus thoracis|Transversus thoracis muscle|복장뼈 아래쪽과 칼돌기 뒷면|2~6번 갈비연골 안쪽면|갈비사이신경|갈비뼈를 내린다
+가슴·배|가로막|횡격막|Diaphragm|Diaphragm|칼돌기, 아래쪽 갈비뼈 6쌍, L1~L3 앞면|가운데의 중심널힘줄|가로막신경(C3~C5)|들숨의 주된 근육. 내려가며 가슴안을 넓힌다
+가슴·배|배곧은근|복직근|Rectus abdominis|Rectus abdominis muscle|두덩뼈능선, 두덩결합|5~7번 갈비연골, 칼돌기|T7~T12 앞가지(갈비사이신경·갈비밑신경)|허리를 굽히고 배 안의 압력을 높인다
+가슴·배|배바깥빗근|외복사근|External oblique|External abdominal oblique muscle|5~12번 갈비뼈 바깥면|엉덩뼈능선, 두덩뼈결절, 백색선|T7~T12 앞가지|양쪽: 허리를 굽힌다. 한쪽: 같은 쪽으로 기울이고 반대쪽으로 돌린다
+가슴·배|배속빗근|내복사근|Internal oblique|Internal abdominal oblique muscle|등허리근막, 엉덩뼈능선, 샅고랑인대 가쪽(엉덩허리근막)|10~12번 갈비뼈, 백색선, 두덩뼈|T7~T12 앞가지, L1|양쪽: 허리를 굽힌다. 한쪽: 같은 쪽으로 기울이고 같은 쪽으로 돌린다
+가슴·배|배가로근|복횡근|Transversus abdominis|Transversus abdominis muscle|7~12번 갈비연골 안쪽면, 등허리근막, 엉덩뼈능선, 샅고랑인대 가쪽|백색선, 두덩뼈|T7~T12 앞가지, L1|배를 조여 배 안의 압력을 높이고 허리를 안정시킨다
+가슴·배|배세모근|추체근|Pyramidalis|Pyramidalis muscle|두덩뼈 앞면|백색선 아래쪽|갈비밑신경(T12)|백색선을 팽팽하게 한다. 없는 사람도 있다
+가슴·배|고환올림근|거고근|Cremaster|~Hip bone|배속빗근 아래 섬유와 샅고랑인대|정삭을 둘러싼다(남성)|음부넙다리신경의 음부가지(L1~L2)|고환을 끌어올린다
+골반|항문올림근|항문거근|Levator ani|Pubococcygeus muscle;Iliococcygeus muscle;Pubo-analis muscle|두덩뼈 뒷면, 항문올림근힘줄활, 궁둥뼈가시|꼬리뼈, 항문꼬리인대, 샅힘줄중심|항문올림근신경(S4 중심), 음부신경|골반바닥을 이루며 골반 장기를 떠받친다
+골반|꼬리근|미골근|Coccygeus|Coccygeus muscle|궁둥뼈가시|엉치뼈 아래 끝과 꼬리뼈|S4~S5 앞가지|골반바닥 뒤쪽을 받치고 꼬리뼈를 앞으로 당긴다
+골반|바깥항문조임근|외항문괄약근|External anal sphincter|External anal sphincter|항문꼬리인대·꼬리뼈 끝|샅힘줄중심과 항문 둘레|음부신경(S2~S4)의 아래곧창자신경|항문을 조인다
+골반|샅의 근육|회음근(회음횡근·구해면체근·좌골해면체근·외요도괄약근)|Perineal muscles|~~Hip bone;Pubic symphysis|궁둥뼈가지·궁둥뼈결절, 샅힘줄중심|샅힘줄중심, 바깥생식기관의 해면체, 요도 둘레|음부신경(S2~S4)|샅을 받치고 소변과 생식 기능을 돕는다. 마사지 대상 부위가 아니다
+어깨|어깨세모근|삼각근|Deltoid|*part of deltoid muscle|빗장뼈 바깥 1/3, 어깨뼈 봉우리와 가시|위팔뼈 세모근거친면|겨드랑신경(C5~C6)|가운데: 팔 벌림. 앞쪽: 굽힘과 안쪽돌림. 뒤쪽: 폄과 가쪽돌림
+어깨|가시위근|극상근|Supraspinatus|Supraspinatus muscle|어깨뼈 가시위오목|위팔뼈 큰결절 위면|어깨위신경(C5~C6)|팔 벌림의 시작을 돕고 위팔뼈머리를 고정한다. 돌림근띠의 하나
+어깨|가시아래근|극하근|Infraspinatus|Infraspinatus muscle|어깨뼈 가시아래오목|위팔뼈 큰결절 중간면|어깨위신경(C5~C6)|팔을 가쪽으로 돌린다. 돌림근띠의 하나
+어깨|작은원근|소원근|Teres minor|Teres minor muscle|어깨뼈 가쪽모서리 위쪽|위팔뼈 큰결절 아래면|겨드랑신경(C5~C6)|팔을 가쪽으로 돌린다. 돌림근띠의 하나
+어깨|어깨밑근|견갑하근|Subscapularis|Subscapularis muscle|어깨뼈 앞면 어깨뼈밑오목|위팔뼈 작은결절|위·아래어깨밑신경(C5~C6)|팔을 안쪽으로 돌린다. 돌림근띠의 하나
+어깨|큰원근|대원근|Teres major|Teres major muscle|어깨뼈 아래각 뒷면|위팔뼈 작은결절능선(결절사이고랑 안쪽)|아래어깨밑신경(C5~C6, 때로 C7)|팔을 모으고 안쪽으로 돌리며 편다. 돌림근띠에 들지 않는다
+위팔|위팔두갈래근|상완이두근|Biceps brachii|*head of biceps brachii|긴갈래: 관절오목위결절. 짧은갈래: 부리돌기|노뼈거친면, 위팔두갈래근널힘줄(아래팔근막)|근육피부신경(C5~C6)|팔꿈치를 굽히고 아래팔을 뒤친다. 어깨 굽힘을 돕는다
+위팔|위팔근|상완근|Brachialis|Brachialis muscle|위팔뼈 앞면 아래쪽 절반|자뼈거친면과 갈고리돌기|근육피부신경(C5~C6), 가쪽 일부는 노신경(C7)|팔꿈치를 굽힌다. 손의 엎침·뒤침과 상관없이 일한다
+위팔|부리위팔근|오구완근|Coracobrachialis|Coracobrachialis muscle|부리돌기|위팔뼈 안쪽면 가운데|근육피부신경(C5~C7)|팔을 굽히고 모은다. 근육피부신경이 이 근육을 뚫고 지난다
+위팔|위팔세갈래근|상완삼두근|Triceps brachii|*head of triceps brachii|긴갈래: 관절오목아래결절. 가쪽갈래: 위팔뼈 뒷면 위가쪽. 안쪽갈래: 위팔뼈 뒷면 아래쪽|자뼈 팔꿈치머리|노신경(C6~C8)|팔꿈치를 편다. 긴갈래는 어깨 폄과 모음을 돕는다
+아래팔|팔꿈치근|주근|Anconeus|Anconeus muscle|위팔뼈 가쪽위관절융기 뒤|팔꿈치머리 가쪽과 자뼈 뒷면 위쪽|노신경(C6~C8)|팔꿈치 폄을 돕고 관절을 안정시킨다
+아래팔|원엎침근|원회내근|Pronator teres|*head of pronator teres|위팔뼈 안쪽위관절융기, 자뼈 갈고리돌기|노뼈 가쪽면 가운데|정중신경(C6~C7)|아래팔을 엎치고 팔꿈치 굽힘을 돕는다
+아래팔|노쪽손목굽힘근|요측수근굴근|Flexor carpi radialis|Flexor carpi radialis|위팔뼈 안쪽위관절융기|둘째(셋째) 손허리뼈 바닥|정중신경(C6~C7)|손목을 굽히고 엄지 쪽으로 벌린다
+아래팔|긴손바닥근|장장근|Palmaris longus|Palmaris longus muscle|위팔뼈 안쪽위관절융기|손바닥널힘줄, 굽힘근지지띠|정중신경(C7~C8)|손목을 약하게 굽히고 손바닥널힘줄을 당긴다. 없는 사람도 있다
+아래팔|자쪽손목굽힘근|척측수근굴근|Flexor carpi ulnaris|*head of flexor carpi ulnaris|위팔뼈 안쪽위관절융기, 자뼈 팔꿈치머리와 뒤모서리|콩알뼈, 갈고리뼈, 다섯째 손허리뼈|자신경(C7~T1)|손목을 굽히고 새끼손가락 쪽으로 모은다
+아래팔|얕은손가락굽힘근|천지굴근|Flexor digitorum superficialis|*head of flexor digitorum superficialis|위팔뼈 안쪽위관절융기, 자뼈 갈고리돌기, 노뼈 앞면|둘째~다섯째 손가락 중간마디뼈|정중신경(C8~T1)|손가락 몸쪽마디(PIP)를 굽힌다
+아래팔|깊은손가락굽힘근|심지굴근|Flexor digitorum profundus|Flexor digitorum profundus|자뼈 앞면·안쪽면 위쪽, 아래팔뼈사이막|둘째~다섯째 손가락 끝마디뼈|둘째·셋째: 정중신경(앞뼈사이신경). 넷째·다섯째: 자신경(C8~T1)|손가락 끝마디(DIP)를 굽힌다
+아래팔|긴엄지굽힘근|장무지굴근|Flexor pollicis longus|Flexor pollicis longus|노뼈 앞면, 아래팔뼈사이막|엄지 끝마디뼈|앞뼈사이신경(정중신경, C8~T1)|엄지 끝마디를 굽힌다
+아래팔|네모엎침근|방형회내근|Pronator quadratus|Pronator quadratus|자뼈 앞면 아래 1/4|노뼈 앞면 아래 1/4|앞뼈사이신경(정중신경, C8~T1)|아래팔을 엎친다
+아래팔|위팔노근|완요골근|Brachioradialis|Brachioradialis muscle|위팔뼈 가쪽위관절융기위능선|노뼈붓돌기|노신경(C5~C6)|아래팔이 중간 위치일 때 팔꿈치를 굽힌다
+아래팔|긴노쪽손목폄근|장요측수근신근|Extensor carpi radialis longus|Extensor carpi radialis longus|위팔뼈 가쪽위관절융기위능선|둘째 손허리뼈 바닥 뒷면|노신경(C6~C7)|손목을 펴고 엄지 쪽으로 벌린다
+아래팔|짧은노쪽손목폄근|단요측수근신근|Extensor carpi radialis brevis|Extensor carpi radialis brevis|위팔뼈 가쪽위관절융기|셋째 손허리뼈 바닥 뒷면|노신경 깊은가지(C7~C8)|손목을 펴고 엄지 쪽으로 벌린다. 테니스팔꿈치에서 가장 흔히 문제가 된다
+아래팔|손가락폄근|지신근|Extensor digitorum|Extensor digitorum|위팔뼈 가쪽위관절융기|둘째~다섯째 손가락 중간·끝마디뼈(폄근널힘줄)|뒤뼈사이신경(노신경, C7~C8)|손가락과 손목을 편다
+아래팔|새끼폄근|소지신근|Extensor digiti minimi|Extensor digiti minimi|위팔뼈 가쪽위관절융기|새끼손가락 폄근널힘줄|뒤뼈사이신경(노신경, C7~C8)|새끼손가락을 편다
+아래팔|자쪽손목폄근|척측수근신근|Extensor carpi ulnaris|*head of extensor carpi ulnaris|위팔뼈 가쪽위관절융기, 자뼈 뒤모서리|다섯째 손허리뼈 바닥|뒤뼈사이신경(노신경, C7~C8)|손목을 펴고 새끼손가락 쪽으로 모은다
+아래팔|손뒤침근|회외근|Supinator|Supinator|위팔뼈 가쪽위관절융기, 자뼈 손뒤침근능선|노뼈 위쪽 1/3의 가쪽면|노신경 깊은가지(C6~C7)|아래팔을 뒤친다. 노신경 깊은가지가 이 근육을 뚫고 지난다
+아래팔|긴엄지벌림근|장무지외전근|Abductor pollicis longus|Abductor pollicis longus|노뼈와 자뼈 뒷면, 뼈사이막|첫째 손허리뼈 바닥|뒤뼈사이신경(노신경, C7~C8)|엄지를 벌린다
+아래팔|짧은엄지폄근|단무지신근|Extensor pollicis brevis|Extensor pollicis brevis|노뼈 뒷면, 뼈사이막|엄지 첫마디뼈 바닥|뒤뼈사이신경(노신경, C7~C8)|엄지 첫마디를 편다. 긴엄지벌림근과 함께 드퀘르벵병에서 아프다
+아래팔|긴엄지폄근|장무지신근|Extensor pollicis longus|Extensor pollicis longus|자뼈 뒷면 가운데, 뼈사이막|엄지 끝마디뼈 바닥|뒤뼈사이신경(노신경, C7~C8)|엄지 끝마디를 편다
+아래팔|집게폄근|시지신근|Extensor indicis|Extensor indicis|자뼈 뒷면 아래쪽, 뼈사이막|집게손가락 폄근널힘줄|뒤뼈사이신경(노신경, C7~C8)|집게손가락을 편다
+손|짧은엄지벌림근|단무지외전근|Abductor pollicis brevis|Abductor pollicis brevis|굽힘근지지띠, 손배뼈, 큰마름뼈|엄지 첫마디뼈 바닥 가쪽|정중신경 되돌이가지(C8~T1)|엄지를 벌린다
+손|짧은엄지굽힘근|단무지굴근|Flexor pollicis brevis|*head of flexor pollicis brevis|굽힘근지지띠, 큰마름뼈, 작은마름뼈·알머리뼈|엄지 첫마디뼈 바닥|얕은갈래: 정중신경. 깊은갈래: 자신경(C8~T1)|엄지 첫마디를 굽힌다
+손|엄지맞섬근|무지대립근|Opponens pollicis|Opponens pollicis muscle|굽힘근지지띠, 큰마름뼈|첫째 손허리뼈 가쪽|정중신경 되돌이가지(C8~T1)|엄지를 다른 손가락과 맞댄다
+손|엄지모음근|무지내전근|Adductor pollicis|*head of adductor pollicis|알머리뼈, 둘째·셋째 손허리뼈|엄지 첫마디뼈 바닥 안쪽|자신경 깊은가지(C8~T1)|엄지를 손바닥 쪽으로 모은다
+손|새끼벌림근|소지외전근|Abductor digiti minimi (hand)|Abductor digiti minimi of hand|콩알뼈|새끼손가락 첫마디뼈 바닥|자신경 깊은가지(C8~T1)|새끼손가락을 벌린다
+손|짧은새끼굽힘근|단소지굴근|Flexor digiti minimi brevis (hand)|Flexor digiti minimi of hand|갈고리뼈 갈고리, 굽힘근지지띠|새끼손가락 첫마디뼈 바닥|자신경 깊은가지(C8~T1)|새끼손가락 첫마디를 굽힌다
+손|새끼맞섬근|소지대립근|Opponens digiti minimi (hand)|Opponens digiti minimi muscle of hand|갈고리뼈 갈고리, 굽힘근지지띠|다섯째 손허리뼈 안쪽|자신경 깊은가지(C8~T1)|새끼손가락을 엄지 쪽으로 맞댄다
+손|짧은손바닥근|단장근|Palmaris brevis|~Pisiform bone;Fifth metacarpal bone|손바닥널힘줄, 굽힘근지지띠|손바닥 안쪽 피부|자신경 얕은가지(C8~T1)|새끼두덩 피부에 주름을 만들어 물건 쥐기를 돕는다
+손|벌레근(손)|충양근(손)|Lumbricals of hand|Lumbrical muscles of hand|깊은손가락굽힘근 힘줄|둘째~다섯째 손가락 폄근널힘줄 가쪽|첫째·둘째: 정중신경. 셋째·넷째: 자신경(C8~T1)|손허리손가락관절은 굽히고 손가락뼈사이관절은 편다
+손|바닥쪽뼈사이근(손)|장측골간근|Palmar interossei|Palmar interossei muscles|둘째·넷째·다섯째 손허리뼈|같은 손가락의 첫마디뼈와 폄근널힘줄|자신경 깊은가지(C8~T1)|손가락을 가운뎃손가락 쪽으로 모은다
+손|등쪽뼈사이근(손)|배측골간근(손)|Dorsal interossei of hand|Dorsal interossei muscles of hand|이웃한 두 손허리뼈 사이|둘째~넷째 손가락 첫마디뼈와 폄근널힘줄|자신경 깊은가지(C8~T1)|손가락을 가운뎃손가락에서 멀리 벌린다
+골반|큰허리근|대요근|Psoas major|Psoas major|T12~L5 척추뼈몸통과 원반, L1~L5 가로돌기|넙다리뼈 작은돌기|L1~L3 앞가지|엉덩관절을 굽힌다. 허리 앞 깊은 곳에 있고 근육 속으로 허리신경얼기가 지난다
+골반|작은허리근|소요근|Psoas minor|~~Vertebra T12;Vertebra L1|T12~L1 척추뼈몸통과 원반|두덩뼈빗선, 엉덩두덩융기|L1 앞가지|허리 굽힘을 약하게 돕는다. 없는 사람이 더 많다
+골반|엉덩근|장골근|Iliacus|Iliacus muscle|엉덩뼈오목|넙다리뼈 작은돌기(큰허리근 힘줄과 함께)|넙다리신경(L2~L3)|엉덩관절을 굽힌다. 큰허리근과 합쳐 엉덩허리근이라 한다
+엉덩이|큰볼기근|대둔근|Gluteus maximus|Gluteus maximus muscle|엉덩뼈 뒤쪽, 엉치뼈·꼬리뼈 뒷면, 엉치결절인대|엉덩정강근막띠, 넙다리뼈 볼기근거친면|아래볼기신경(L5~S2)|엉덩관절을 펴고 가쪽으로 돌린다. 계단 오르기, 일어서기에 쓴다
+엉덩이|중간볼기근|중둔근|Gluteus medius|Gluteus medius muscle|엉덩뼈 바깥면(앞·뒤볼기근선 사이)|넙다리뼈 큰돌기 가쪽면|위볼기신경(L4~S1)|엉덩관절을 벌리고 앞쪽 섬유는 안쪽으로 돌린다. 한 발로 설 때 골반을 수평으로 유지한다
+엉덩이|작은볼기근|소둔근|Gluteus minimus|Gluteus minimus muscle|엉덩뼈 바깥면(앞·아래볼기근선 사이)|넙다리뼈 큰돌기 앞면|위볼기신경(L4~S1)|엉덩관절을 벌리고 안쪽으로 돌린다
+엉덩이|넙다리근막긴장근|대퇴근막장근|Tensor fasciae latae|Tensor fasciae latae|앞위엉덩뼈가시와 엉덩뼈능선 앞쪽|엉덩정강근막띠를 거쳐 정강뼈 가쪽관절융기|위볼기신경(L4~S1)|엉덩관절을 굽히고 벌리고 안쪽으로 돌린다. 편 무릎을 안정시킨다
+엉덩이|궁둥구멍근|이상근|Piriformis|Piriformis muscle|엉치뼈 앞면(S2~S4)|넙다리뼈 큰돌기 위끝|궁둥구멍근신경(S1~S2)|편 엉덩관절을 가쪽으로 돌리고, 굽힌 상태에서는 벌린다. 보통 바로 아래로 궁둥신경이 나온다
+엉덩이|위쌍둥이근|상쌍자근|Gemellus superior|Superior gemellus muscle|궁둥뼈가시|넙다리뼈 큰돌기 안쪽(돌기오목)|속폐쇄근신경(L5~S1)|엉덩관절을 가쪽으로 돌린다
+엉덩이|속폐쇄근|내폐쇄근|Obturator internus|Obturator internus|폐쇄막 안쪽면과 둘레 뼈|넙다리뼈 큰돌기 안쪽(돌기오목)|속폐쇄근신경(L5~S1)|엉덩관절을 가쪽으로 돌린다
+엉덩이|아래쌍둥이근|하쌍자근|Gemellus inferior|Inferior gemellus muscle|궁둥뼈결절 위쪽|넙다리뼈 큰돌기 안쪽(돌기오목)|넙다리네모근신경(L5~S1)|엉덩관절을 가쪽으로 돌린다
+엉덩이|넙다리네모근|대퇴방형근|Quadratus femoris|Quadratus femoris muscle|궁둥뼈결절 가쪽|넙다리뼈 돌기사이능선|넙다리네모근신경(L5~S1)|엉덩관절을 가쪽으로 돌린다
+엉덩이|바깥폐쇄근|외폐쇄근|Obturator externus|Obturator externus|폐쇄막 바깥면과 둘레 뼈|넙다리뼈 돌기오목|폐쇄신경(L3~L4)|엉덩관절을 가쪽으로 돌린다
+넓적다리|넙다리곧은근|대퇴직근|Rectus femoris|Rectus femoris muscle|앞아래엉덩뼈가시, 절구 위쪽|무릎뼈를 거쳐 무릎인대로 정강뼈거친면|넙다리신경(L2~L4)|무릎을 펴고 엉덩관절을 굽힌다. 넙다리네갈래근의 하나
+넓적다리|가쪽넓은근|외측광근|Vastus lateralis|Vastus lateralis muscle|넙다리뼈 큰돌기, 거친선 가쪽|무릎뼈를 거쳐 무릎인대로 정강뼈거친면|넙다리신경(L2~L4)|무릎을 편다. 넙다리네갈래근의 하나
+넓적다리|중간넓은근|중간광근|Vastus intermedius|Vastus intermedius muscle|넙다리뼈 앞면과 가쪽면|무릎뼈를 거쳐 무릎인대로 정강뼈거친면|넙다리신경(L2~L4)|무릎을 편다. 넙다리곧은근 밑에 있다. 넙다리네갈래근의 하나
+넓적다리|안쪽넓은근|내측광근|Vastus medialis|Vastus medialis muscle|넙다리뼈 돌기사이선, 거친선 안쪽|무릎뼈를 거쳐 무릎인대로 정강뼈거친면|넙다리신경(L2~L4)|무릎을 펴고 무릎뼈를 안쪽에서 잡아 준다. 넙다리네갈래근의 하나
+넓적다리|무릎관절근|슬관절근|Articularis genus|~Femur;Patella|넙다리뼈 앞면 아래쪽|무릎관절 윤활막(무릎위주머니)|넙다리신경(L3~L4)|무릎을 펼 때 관절주머니가 끼지 않게 당긴다
+넓적다리|넙다리빗근|봉공근|Sartorius|Sartorius muscle|앞위엉덩뼈가시|정강뼈 안쪽면 위쪽(거위발)|넙다리신경(L2~L3)|엉덩관절을 굽히고 벌리고 가쪽으로 돌리며 무릎을 굽힌다. 몸에서 가장 긴 근육
+넓적다리|두덩근|치골근|Pectineus|Pectineus muscle|두덩뼈빗(두덩뼈 위가지)|넙다리뼈 두덩근선|넙다리신경(L2~L3), 때로 폐쇄신경|엉덩관절을 모으고 굽힌다
+넓적다리|긴모음근|장내전근|Adductor longus|Adductor longus|두덩뼈몸통 앞면|넙다리뼈 거친선 가운데|폐쇄신경(L2~L4)|엉덩관절을 모은다
+넓적다리|짧은모음근|단내전근|Adductor brevis|Adductor brevis|두덩뼈몸통과 아래가지|넙다리뼈 두덩근선과 거친선 위쪽|폐쇄신경(L2~L4)|엉덩관절을 모은다
+넓적다리|큰모음근|대내전근|Adductor magnus|Adductor magnus;(Adductor minimus)|모음근 부분: 두덩뼈 아래가지·궁둥뼈가지. 햄스트링 부분: 궁둥뼈결절|넙다리뼈 거친선, 모음근결절|모음근 부분: 폐쇄신경(L2~L4). 햄스트링 부분: 정강신경(L4)|엉덩관절을 모은다. 뒤쪽 부분은 엉덩관절을 편다
+넓적다리|두덩정강근|박근|Gracilis|Gracilis muscle|두덩뼈몸통과 아래가지|정강뼈 안쪽면 위쪽(거위발)|폐쇄신경(L2~L3)|엉덩관절을 모으고 무릎을 굽힌다
+넓적다리|넙다리두갈래근|대퇴이두근|Biceps femoris|*head of biceps femoris|긴갈래: 궁둥뼈결절. 짧은갈래: 넙다리뼈 거친선|종아리뼈머리|긴갈래: 정강신경. 짧은갈래: 온종아리신경(L5~S2)|무릎을 굽히고 가쪽으로 돌린다. 긴갈래는 엉덩관절을 편다. 햄스트링의 하나
+넓적다리|반힘줄근|반건양근|Semitendinosus|Semitendinosus muscle|궁둥뼈결절|정강뼈 안쪽면 위쪽(거위발)|정강신경(L5~S2)|엉덩관절을 펴고 무릎을 굽히며 안쪽으로 돌린다. 햄스트링의 하나
+넓적다리|반막근|반막양근|Semimembranosus|Semimembranosus muscle|궁둥뼈결절|정강뼈 안쪽관절융기 뒤쪽|정강신경(L5~S2)|엉덩관절을 펴고 무릎을 굽히며 안쪽으로 돌린다. 햄스트링의 하나
+종아리|앞정강근|전경골근|Tibialis anterior|Tibialis anterior muscle|정강뼈 가쪽면 위쪽, 뼈사이막|안쪽쐐기뼈, 첫째 발허리뼈 바닥|깊은종아리신경(L4~L5)|발목을 등쪽으로 굽히고 안쪽으로 번지게 한다
+종아리|긴엄지폄근(발)|장무지신근|Extensor hallucis longus|Extensor hallucis longus|종아리뼈 앞면 가운데, 뼈사이막|엄지발가락 끝마디뼈|깊은종아리신경(L5~S1)|엄지발가락을 펴고 발목을 등쪽으로 굽힌다
+종아리|긴발가락폄근|장지신근|Extensor digitorum longus|Extensor digitorum longus;Tendon of extensor digitorum longus|정강뼈 가쪽관절융기, 종아리뼈 앞면|둘째~다섯째 발가락 중간·끝마디뼈|깊은종아리신경(L5~S1)|발가락을 펴고 발목을 등쪽으로 굽힌다
+종아리|셋째종아리근|제3비골근|Fibularis tertius|Fibularis tertius muscle|종아리뼈 앞면 아래쪽|다섯째 발허리뼈 바닥|깊은종아리신경(L5~S1)|발목을 등쪽으로 굽히고 가쪽으로 번지게 한다. 없는 사람도 있다
+종아리|긴종아리근|장비골근|Fibularis longus|Fibularis longus muscle|종아리뼈머리와 가쪽면 위쪽|안쪽쐐기뼈와 첫째 발허리뼈 바닥(발바닥을 가로지름)|얕은종아리신경(L5~S1)|발을 가쪽으로 번지게 하고 발바닥쪽으로 굽힌다
+종아리|짧은종아리근|단비골근|Fibularis brevis|Fibularis brevis muscle|종아리뼈 가쪽면 아래쪽|다섯째 발허리뼈거친면|얕은종아리신경(L5~S1)|발을 가쪽으로 번지게 하고 발바닥쪽굽힘을 돕는다
+종아리|장딴지근|비복근|Gastrocnemius|*head of gastrocnemius|넙다리뼈 안쪽·가쪽관절융기 뒤쪽|발꿈치힘줄로 발꿈치뼈|정강신경(S1~S2)|발목을 발바닥쪽으로 굽히고 무릎을 굽힌다
+종아리|가자미근|비목어근|Soleus|Soleus muscle|종아리뼈머리와 뒷면 위쪽, 정강뼈 가자미근선|발꿈치힘줄로 발꿈치뼈|정강신경(S1~S2)|발목을 발바닥쪽으로 굽힌다. 서 있을 때 자세를 유지하고 정맥피를 올려 보낸다
+종아리|장딴지빗근|족척근|Plantaris|Plantaris muscle|넙다리뼈 가쪽위관절융기위선|발꿈치뼈(발꿈치힘줄 안쪽)|정강신경(S1~S2)|장딴지근을 약하게 돕는다. 없는 사람도 있다
+종아리|오금근|슬와근|Popliteus|Popliteus muscle|넙다리뼈 가쪽관절융기|정강뼈 뒷면 위쪽(가자미근선 위)|정강신경(L4~S1)|편 무릎의 잠금을 풀어 굽힘을 시작하게 한다. 뒤쪽 얕은 곳으로 오금혈관과 정강신경이 지난다
+종아리|긴발가락굽힘근|장지굴근|Flexor digitorum longus|Flexor digitorum longus|정강뼈 뒷면|둘째~다섯째 발가락 끝마디뼈|정강신경(S2~S3)|발가락을 굽히고 발바닥쪽굽힘을 돕는다
+종아리|긴엄지굽힘근(발)|장무지굴근|Flexor hallucis longus|Flexor hallucis longus|종아리뼈 뒷면 아래 2/3|엄지발가락 끝마디뼈|정강신경(S2~S3)|엄지발가락을 굽힌다. 걸을 때 땅을 민다
+종아리|뒤정강근|후경골근|Tibialis posterior|Tibialis posterior muscle|정강뼈·종아리뼈 뒷면, 뼈사이막|발배뼈거친면, 쐐기뼈, 둘째~넷째 발허리뼈 바닥|정강신경(L4~L5)|발을 안쪽으로 번지게 하고 발바닥쪽으로 굽힌다. 발 안쪽 세로활을 받친다
+발|짧은발가락폄근|단지신근|Extensor digitorum brevis|Extensor digitorum brevis|발꿈치뼈 윗면 앞쪽|둘째~넷째 발가락 폄근 힘줄|깊은종아리신경(L5~S1)|둘째~넷째 발가락을 편다
+발|짧은엄지폄근(발)|단무지신근|Extensor hallucis brevis|Extensor hallucis brevis|발꿈치뼈 윗면 앞쪽|엄지발가락 첫마디뼈 바닥|깊은종아리신경(L5~S1)|엄지발가락 첫마디를 편다
+발|엄지벌림근(발)|무지외전근|Abductor hallucis|Abductor hallucis|발꿈치뼈융기 안쪽, 발바닥널힘줄|엄지발가락 첫마디뼈 바닥 안쪽|안쪽발바닥신경(S1~S3)|엄지발가락을 벌리고 굽힌다. 발바닥 첫째 층
+발|짧은발가락굽힘근|단지굴근|Flexor digitorum brevis|Flexor digitorum brevis|발꿈치뼈융기 안쪽, 발바닥널힘줄|둘째~다섯째 발가락 중간마디뼈|안쪽발바닥신경(S1~S3)|발가락 중간마디를 굽힌다. 발바닥 첫째 층
+발|새끼벌림근(발)|소지외전근|Abductor digiti minimi (foot)|Abductor digiti minimi of foot|발꿈치뼈융기, 발바닥널힘줄|새끼발가락 첫마디뼈 바닥 가쪽|가쪽발바닥신경(S1~S3)|새끼발가락을 벌리고 굽힌다. 발바닥 첫째 층
+발|발바닥네모근|족저방형근|Quadratus plantae|Quadratus plantae muscle|발꿈치뼈 안쪽면과 가쪽 가장자리|긴발가락굽힘근 힘줄|가쪽발바닥신경(S1~S3)|긴발가락굽힘근의 당기는 방향을 바로잡는다. 발바닥 둘째 층
+발|벌레근(발)|충양근(발)|Lumbricals of foot|Lumbrical muscles of foot|긴발가락굽힘근 힘줄|둘째~다섯째 발가락 폄근널힘줄 안쪽|첫째: 안쪽발바닥신경. 나머지: 가쪽발바닥신경|발허리발가락관절은 굽히고 발가락뼈사이관절은 편다. 발바닥 둘째 층
+발|짧은엄지굽힘근(발)|단무지굴근|Flexor hallucis brevis|*head of flexor hallucis brevis|입방뼈, 가쪽쐐기뼈, 뒤정강근 힘줄|엄지발가락 첫마디뼈 바닥 양옆(종자뼈를 거침)|안쪽발바닥신경(S1~S2)|엄지발가락 첫마디를 굽힌다. 발바닥 셋째 층
+발|엄지모음근(발)|무지내전근|Adductor hallucis|*head of adductor hallucis|빗갈래: 둘째~넷째 발허리뼈 바닥. 가로갈래: 발허리발가락관절 인대|엄지발가락 첫마디뼈 바닥 가쪽|가쪽발바닥신경 깊은가지(S2~S3)|엄지발가락을 모으고 발의 가로활을 받친다. 발바닥 셋째 층
+발|짧은새끼굽힘근(발)|단소지굴근|Flexor digiti minimi brevis (foot)|Flexor digiti minimi of foot;(Opponens digiti minimi muscle of foot)|다섯째 발허리뼈 바닥|새끼발가락 첫마디뼈 바닥|가쪽발바닥신경 얕은가지(S2~S3)|새끼발가락 첫마디를 굽힌다. 발바닥 셋째 층
+발|바닥쪽뼈사이근(발)|저측골간근|Plantar interossei|Plantar interossei muscles|셋째~다섯째 발허리뼈|셋째~다섯째 발가락 첫마디뼈 안쪽|가쪽발바닥신경(S2~S3)|발가락을 둘째 발가락 쪽으로 모은다. 발바닥 넷째 층
+발|등쪽뼈사이근(발)|배측골간근(발)|Dorsal interossei of foot|Dorsal interossei muscles of foot|이웃한 두 발허리뼈 사이|둘째~넷째 발가락 첫마디뼈|가쪽발바닥신경(S2~S3)|발가락을 둘째 발가락에서 멀리 벌린다. 발바닥 넷째 층
+머리|귓속 근육|고막장근·등골근|Tensor tympani and stapedius|~~Malleus;Stapes|고막긴장근: 귀관 연골과 나비뼈 큰날개. 등자근: 가운데귀 뒤벽의 피라미드융기|고막긴장근: 망치뼈. 등자근: 등자뼈|고막긴장근: 아래턱신경(CN V3). 등자근: 얼굴신경(CN VII)|큰 소리에 귓속뼈의 떨림을 줄인다. 등자근은 몸에서 가장 작은 뼈대근육이다

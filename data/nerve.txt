@@ -1,0 +1,74 @@
+# region|한글|옛용어|English|mesh|뿌리·나오는 곳|지나는 길|운동|감각
+등·허리|척수|척수|Spinal cord|~Vertebra C*;Vertebra T*;Vertebra L1;Vertebra L2|뇌의 숨뇌에서 이어진다|척주관 속을 지나 어른에서는 보통 L1~L2 높이에서 끝난다|뇌의 운동 명령을 몸으로 전한다|몸의 감각을 뇌로 전한다
+등·허리|척수신경과 신경뿌리|척수신경, 신경근|Spinal nerves and roots|* root of spinal nerve;Spinal ganglion>Vertebra *|모두 31쌍: 목 8, 가슴 12, 허리 5, 엉치 5, 꼬리 1|척추뼈 사이의 척추사이구멍으로 나와 앞가지와 뒤가지로 갈라진다|앞뿌리로 운동신경이 나간다|뒤뿌리로 감각신경이 들어온다. 척수신경절은 뒤뿌리에 있다
+등·허리|말총|마미|Cauda equina|Cauda equina>Vertebra L*;Sacrum|L2 아래의 허리·엉치·꼬리신경 뿌리 다발|척수가 끝난 아래 척주관 속을 내려간다|다리, 방광, 항문조임근|다리와 샅. 샅 감각이 없거나 소변을 못 보면 응급이므로 바로 병원에 가야 한다
+등·허리|척수신경 뒤가지|척수신경 후지|Posterior rami of spinal nerves|~Vertebra T*;Vertebra L*|각 척수신경|척추 뒤쪽으로 돌아가 등 근육 속으로 들어간다|척주세움근, 가로돌기가시근육, 널판근 등 깊은 등 근육|등 가운데 쪽 피부
+등·허리|교감신경줄기|교감신경간|Sympathetic trunk|Sympathetic trunk;Ganglia of sympathetic trunk>Vertebra *|척수 T1~L2에서 나온 교감신경|척주 양옆을 따라 머리뼈바닥에서 꼬리뼈까지|혈관·땀샘·내장의 자동 조절(뼈대근육을 움직이지 않음)|내장 통증 신호가 함께 지난다
+머리|후각신경(제1뇌신경)|후신경|Olfactory nerve (CN I)|Olfactory nerve (I)>Ethmoid bone|코안 위쪽 점막|벌집뼈 체판을 지나 후각망울로 간다|없음|냄새
+머리|시각신경(제2뇌신경)|시신경|Optic nerve (CN II)|Optic nerve (II)>Sphenoid bone|눈의 망막|나비뼈 시각신경관을 지나 시각교차로 간다|없음|시각
+머리|눈돌림신경(제3뇌신경)|동안신경|Oculomotor nerve (CN III)|Oculomotor nerve (III)>Sphenoid bone|중간뇌|위눈확틈새로 눈확에 들어간다|위·아래·안쪽곧은근, 아래빗근, 위눈꺼풀올림근. 부교감섬유는 동공을 좁힌다|없음
+머리|도르래신경(제4뇌신경)|활차신경|Trochlear nerve (CN IV)|Trochlear nerve (IV)>Sphenoid bone|중간뇌 뒤쪽|위눈확틈새로 눈확에 들어간다|위빗근|없음
+머리|삼차신경(제5뇌신경)|삼차신경|Trigeminal nerve (CN V)|Trigeminal nerve (V);* root of trigeminal nerve;Ophthalmic nerve;Maxillary nerve;* division of mandibular nerve|다리뇌|삼차신경절에서 눈신경·위턱신경·아래턱신경으로 갈라진다|아래턱신경만 운동: 씹기근육, 턱목뿔근, 두힘살근 앞힘살 등|얼굴 대부분
+머리|눈신경(V1)|안신경|Ophthalmic nerve (V1)|Ophthalmic nerve|삼차신경 첫째 가지|위눈확틈새를 지나 눈확위신경 등으로 이마에 나온다|없음|이마, 위눈꺼풀, 콧등, 눈알 표면
+머리|위턱신경(V2)|상악신경|Maxillary nerve (V2)|Maxillary nerve|삼차신경 둘째 가지|나비뼈 원형구멍을 지나 눈확아래구멍으로 얼굴에 나온다|없음|아래눈꺼풀, 뺨, 코옆, 윗입술, 윗니
+머리|아래턱신경(V3)|하악신경|Mandibular nerve (V3)|* division of mandibular nerve;Buccal nerve;Lingual nerve;Inferior alveolar nerve;Mental nerve;Nerve to mylohyoid muscle|삼차신경 셋째 가지|나비뼈 타원구멍을 지나 아래이틀신경·혀신경 등으로 갈라진다|깨물근, 관자근, 안쪽·가쪽날개근, 턱목뿔근, 두힘살근 앞힘살|아래턱, 아랫입술, 아랫니, 혀 앞 2/3의 일반감각
+머리|갓돌림신경(제6뇌신경)|외전신경|Abducens nerve (CN VI)|Abducens nerve (VI)>Sphenoid bone|다리뇌와 숨뇌 사이|위눈확틈새로 눈확에 들어간다|가쪽곧은근|없음
+머리|얼굴신경(제7뇌신경)|안면신경|Facial nerve (CN VII)|Facial nerve (VII)>Temporal bone|다리뇌와 숨뇌 사이|관자뼈의 붓꼭지구멍으로 나와 귀밑샘 속에서 관자·광대·볼·턱모서리·목가지로 갈라진다|얼굴 표정근육, 두힘살근 뒤힘살, 붓목뿔근, 등자근|혀 앞 2/3의 맛
+머리|속귀신경(제8뇌신경)|내이신경, 전정와우신경|Vestibulocochlear nerve (CN VIII)|Vestibulocochlear nerve (VIII);Vestibular nerve;Cochlear nerve>Temporal bone|다리뇌와 숨뇌 사이|관자뼈 속귀길로 들어간다|없음|청각과 평형감각
+목|혀인두신경(제9뇌신경)|설인신경|Glossopharyngeal nerve (CN IX)|Glossopharyngeal nerve (IX)|숨뇌|목정맥구멍으로 나와 인두와 혀뿌리로 간다|붓인두근|혀 뒤 1/3의 맛과 일반감각, 인두, 목동맥토리·목동맥팽대
+목|미주신경(제10뇌신경)|미주신경|Vagus nerve (CN X)|Vagus nerve (X)|숨뇌|목정맥구멍으로 나와 목동맥·속목정맥과 나란히 내려가 가슴과 배까지 간다|인두·후두·물렁입천장 근육 대부분, 심장과 소화관의 부교감 조절|후두, 가슴과 배의 장기
+목|더부신경(제11뇌신경)|부신경|Accessory nerve (CN XI)|Accessory nerve (XI)|위쪽 목척수(척수뿌리)|목정맥구멍으로 나와 목빗근을 지나고, 목 뒤가쪽삼각의 얕은 곳을 건너 등세모근으로 간다|목빗근, 등세모근|거의 없음(두 근육의 감각은 목신경이 맡음)
+목|혀밑신경(제12뇌신경)|설하신경|Hypoglossal nerve (CN XII)|Hypoglossal nerve (XII)|숨뇌|혀밑신경관으로 나와 턱 아래를 돌아 혀로 간다|혀의 속근육과 바깥근육(입천장혀근 제외)|없음
+목|뒤통수밑신경|후두하신경|Suboccipital nerve|~Atlas (C1);Occipital bone|C1 뒤가지|뒤통수뼈와 고리뼈 사이로 나온다|뒤통수밑근육 4개|거의 없음
+목|큰뒤통수신경|대후두신경|Greater occipital nerve|~Axis (C2);Occipital bone|C2 뒤가지|아래머리빗근 아래를 돌아 머리반가시근을 뚫고 뒤통수 위로 올라간다|머리반가시근 일부|뒤통수에서 정수리까지의 피부. 눌리면 뒤통수신경통이 생긴다
+목|작은뒤통수신경|소후두신경|Lesser occipital nerve|~Sternocleidomastoid muscle;Temporal bone|목신경얼기 C2(C3)|목빗근 뒤모서리를 따라 귀 뒤로 올라간다|없음|귀 뒤 머리덮개
+목|큰귓바퀴신경|대이개신경|Great auricular nerve|~Sternocleidomastoid muscle;Mandible|목신경얼기 C2~C3|목빗근 뒤모서리 가운데에서 나와 근육 겉을 타고 귀로 올라간다|없음|귓바퀴, 귀밑샘과 턱뼈각 부위 피부
+목|가로목신경|경횡신경|Transverse cervical nerve|~Sternocleidomastoid muscle;Hyoid bone|목신경얼기 C2~C3|목빗근 뒤모서리에서 나와 근육을 앞으로 가로지른다|없음|목 앞쪽 피부
+목|빗장위신경|쇄골상신경|Supraclavicular nerves|~Sternocleidomastoid muscle;Clavicle|목신경얼기 C3~C4|목빗근 뒤모서리에서 나와 빗장뼈 위로 퍼진다|없음|빗장뼈 부위, 가슴 위쪽, 어깨 위 피부
+목|목신경고리|경신경고리|Ansa cervicalis|~~Sternohyoid muscle;Omohyoid muscle|C1~C3 앞가지|속목정맥 앞에서 고리를 이룬다|복장목뿔근, 어깨목뿔근, 복장방패근|없음
+목|가로막신경|횡격막신경|Phrenic nerve|~~Scalenus anterior muscle;Diaphragm|C3~C5 앞가지(주로 C4)|앞목갈비근 앞면을 타고 내려와 가슴안을 지나 가로막으로 간다|가로막|가로막 가운데, 심장막과 가슴막 일부. 어깨 끝으로 연관통이 갈 수 있다
+어깨|팔신경얼기|상완신경총|Brachial plexus|*of brachial plexus|C5~T1 앞가지|앞·중간목갈비근 사이로 나와 첫째 갈비뼈 위, 빗장뼈 아래를 지나 겨드랑이로 간다. 뿌리→줄기→갈래→다발→가지 순서|팔과 어깨의 거의 모든 근육|팔 전체. 빗장뼈 위오목과 겨드랑이는 깊게 누르지 않는다
+어깨|등쪽어깨신경|견갑배신경|Dorsal scapular nerve|Dorsal scapular nerve>Scapula|C5 (C4)|중간목갈비근을 뚫고 어깨뼈 안쪽모서리를 따라 내려간다|큰·작은마름근, 어깨올림근|없음
+어깨|긴가슴신경|장흉신경|Long thoracic nerve|Long thoracic nerve|C5~C7|가슴벽 옆면에서 앞톱니근 겉을 따라 내려간다|앞톱니근|없음. 다치면 날개어깨뼈가 된다
+어깨|어깨위신경|견갑상신경|Suprascapular nerve|Suprascapular nerve>Scapula|C5~C6 (위줄기)|어깨뼈패임을 지나 가시위오목과 가시아래오목으로 간다|가시위근, 가시아래근|어깨관절과 봉우리빗장관절
+어깨|빗장밑근신경|쇄골하근신경|Subclavian nerve|Subclavian nerve>Clavicle|C5~C6 (위줄기)|빗장뼈 뒤로 내려간다|빗장밑근|복장빗장관절
+어깨|가쪽·안쪽가슴근신경|외측·내측흉근신경|Lateral and medial pectoral nerves|Lateral pectoral nerve;Medial pectoral nerve>Clavicle|가쪽: C5~C7. 안쪽: C8~T1|겨드랑이 앞쪽에서 가슴근으로 들어간다|큰가슴근, 작은가슴근|없음
+어깨|위·아래어깨밑신경|상·하견갑하신경|Upper and lower subscapular nerves|Superior subscapular nerve;Inferior subscapular nerve>Scapula|C5~C6 (뒤다발)|어깨뼈 앞면으로 간다|위: 어깨밑근. 아래: 어깨밑근, 큰원근|없음
+어깨|가슴등신경|흉배신경|Thoracodorsal nerve|Thoracodorsal nerve>Scapula|C6~C8 (뒤다발)|겨드랑이 뒤벽을 따라 내려간다|넓은등근|없음
+어깨|겨드랑신경|액와신경|Axillary nerve|Axillary nerve;Muscular branches of axillary nerve;Superior lateral brachial cutaneous nerve>Humerus;Scapula|C5~C6 (뒤다발)|네모공간을 지나 위팔뼈 외과목을 뒤로 돈다|어깨세모근, 작은원근|어깨 바깥쪽 아래 피부
+위팔|근육피부신경|근피신경|Musculocutaneous nerve|Musculocutaneous nerve;Lateral antebrachial cutaneous nerve>Humerus|C5~C7 (가쪽다발)|부리위팔근을 뚫고 위팔두갈래근과 위팔근 사이로 내려간다|부리위팔근, 위팔두갈래근, 위팔근|아래팔 가쪽 피부(가쪽아래팔피부신경)
+위팔|노신경|요골신경|Radial nerve|Radial nerve;Muscular branches of radial nerve>Humerus;Radius|C5~T1 (뒤다발)|위팔뼈 뒷면 노신경고랑을 돌아 가쪽위관절융기 앞에서 얕은가지와 깊은가지로 갈라진다|위팔세갈래근, 팔꿈치근, 위팔노근, 손목과 손가락 폄근|위팔과 아래팔 뒤쪽, 손등 엄지 쪽. 다치면 손목이 처진다
+위팔|안쪽위팔·안쪽아래팔피부신경|내측상완·전완피신경|Medial cutaneous nerves of arm and forearm|Medial brachial cutaneous nerve;Medial antebrachial cutaneous nerve;* branch of medial antebrachial cutaneous nerve>Humerus;Ulna|C8~T1 (안쪽다발)|위팔 안쪽을 따라 내려간다|없음|위팔과 아래팔의 안쪽 피부
+위팔|아래가쪽위팔·뒤아래팔피부신경|하외측상완·후전완피신경|Inferior lateral brachial and posterior antebrachial cutaneous nerves|Inferior lateral brachial cutaneous nerve;Posterior antebrachial cutaneous nerve>Humerus;Radius|노신경의 가지|위팔 뒤가쪽에서 피부로 나온다|없음|위팔 아래 가쪽과 아래팔 뒤쪽 피부
+아래팔|노신경 얕은가지|요골신경 천지|Superficial branch of radial nerve|Superficial branch of radial nerve;Dorsal digital branches of radial nerve>Radius|노신경|위팔노근 밑을 내려가 손목 가까이에서 피부밑으로 나온다|없음|손등 엄지 쪽과 엄지·둘째·셋째 손가락 등쪽
+아래팔|노신경 깊은가지·뒤뼈사이신경|요골신경 심지, 후골간신경|Deep branch of radial nerve / posterior interosseous nerve|Deep branch of radial nerve;Posterior interosseous nerve of forearm>Radius;Ulna|노신경|손뒤침근을 뚫고 아래팔 뒤쪽 깊은 곳으로 간다|손뒤침근, 손가락폄근, 엄지 폄근들, 긴엄지벌림근, 자쪽손목폄근|손목관절(피부감각은 없음)
+아래팔|정중신경|정중신경|Median nerve|Median nerve;Muscular branches of median nerve>Humerus;Radius;Scaphoid bone|C5(C6)~T1 (가쪽·안쪽다발)|위팔동맥과 나란히 내려가 원엎침근 두 갈래 사이, 얕은손가락굽힘근 밑, 손목굴을 지난다|아래팔 앞쪽 굽힘근 대부분, 엄지두덩근육, 첫째·둘째 벌레근|손바닥 엄지 쪽과 엄지~넷째 손가락 가쪽 절반. 손목굴에서 눌리면 손목굴증후군
+아래팔|앞뼈사이신경|전골간신경|Anterior interosseous nerve|Anterior interosseous nerve of forearm>Radius;Ulna|정중신경|아래팔뼈사이막 앞면을 따라 내려간다|긴엄지굽힘근, 깊은손가락굽힘근 가쪽 절반, 네모엎침근|손목관절(피부감각은 없음)
+아래팔|자신경|척골신경|Ulnar nerve|Ulnar nerve;Muscular branches of ulnar nerve;Dorsal branch of ulnar nerve>Humerus;Ulna;Pisiform bone;Hamate bone|C8~T1 (때로 C7)|위팔뼈 안쪽위관절융기 뒤를 지나 아래팔 안쪽으로, 손목에서 자굴(기용굴)로 간다|자쪽손목굽힘근, 깊은손가락굽힘근 안쪽 절반, 손 속근육 대부분|새끼손가락과 넷째 손가락 안쪽 절반, 손 안쪽. 팔꿈치 안쪽을 누르면 찌릿하다
+손|손의 정중신경 가지|정중신경 수지가지|Digital branches of median nerve|*palmar digital branches of median nerve;Palmar branch of median nerve>*metacarpal bone;*phalanx of*hand|정중신경|손목굴을 지나 손가락으로 갈라진다. 바닥가지는 손목굴 겉으로 지난다|엄지두덩근육(되돌이가지), 첫째·둘째 벌레근|엄지~넷째 손가락 가쪽 절반의 바닥쪽
+손|손의 자신경 가지(얕은·깊은)|척골신경 천지·심지|Superficial and deep branches of ulnar nerve|Superficial branch of ulnar nerve;Deep branch of ulnar nerve;*palmar digital branches of ulnar nerve;Palmar branch of ulnar nerve;Dorsal digital branches of ulnar nerve>*metacarpal bone;Pisiform bone;Hamate bone|자신경|콩알뼈 가쪽에서 얕은가지와 깊은가지로 갈라진다|깊은가지: 새끼두덩근육, 뼈사이근, 셋째·넷째 벌레근, 엄지모음근|얕은가지: 새끼손가락과 넷째 손가락 안쪽 절반의 바닥쪽
+가슴·배|갈비사이신경|늑간신경|Intercostal nerves|Intercostal nerves>*rib;Vertebra T*|T1~T11 앞가지|갈비뼈 아래모서리의 고랑을 따라 앞으로 간다|갈비사이근, 배벽 근육(T7~T11)|가슴과 배의 피부. 젖꼭지 높이는 T4, 배꼽 높이는 T10
+가슴·배|갈비밑신경|늑하신경|Subcostal nerve|~Twelfth rib|T12 앞가지|12번 갈비뼈 아래를 따라 간다|배벽 근육, 배세모근|아랫배와 엉덩이 가쪽 위 피부
+골반|엉덩아랫배신경|장골하복신경|Iliohypogastric nerve|Iliohypogastric nerve>Hip bone;Vertebra L1|L1 (T12)|허리네모근 앞을 지나 엉덩뼈능선 위에서 배벽으로 들어간다|배속빗근, 배가로근 일부|두덩뼈 위 아랫배와 엉덩이 가쪽 위 피부
+골반|엉덩샅굴신경|장골서혜신경|Ilio-inguinal nerve|Ilio-inguinal nerve>Hip bone;Vertebra L1|L1|배벽을 지나 샅굴로 나온다|배속빗근, 배가로근 일부|넓적다리 안쪽 위와 바깥생식기관 앞쪽 피부
+골반|음부넙다리신경|음부대퇴신경|Genitofemoral nerve|Genitofemoral nerve;* branch of genitofemoral nerve>Hip bone|L1~L2|큰허리근을 뚫고 앞면을 내려가 음부가지와 넙다리가지로 갈라진다|고환올림근|넙다리삼각 위쪽과 바깥생식기관 피부
+골반|허리신경얼기|요신경총|Lumbar plexus|Femoral nerve;Obturator nerve;Iliohypogastric nerve;Ilio-inguinal nerve;Genitofemoral nerve;Lateral femoral cutaneous nerve>Vertebra L*;Hip bone|L1~L4 앞가지(T12 일부)|큰허리근 속에서 만들어진다. 그림은 여기서 나오는 주요 신경|넓적다리 앞쪽과 안쪽 근육, 아래 배벽|아랫배, 샅, 넓적다리 앞·안·가쪽, 종아리 안쪽
+골반|엉치신경얼기|천골신경총|Sacral plexus|Sciatic nerve;Superior gluteal nerve;Pudendal nerve;Posterior femoral cutaneous nerve;Nerve to piriformis muscle;Nerve to quadratus femoris muscle>Sacrum;Hip bone|L4~S4 앞가지|엉치뼈 앞, 궁둥구멍근 앞면에서 만들어진다. 그림은 여기서 나오는 주요 신경|엉덩이, 넓적다리 뒤, 종아리와 발|엉덩이, 샅, 넓적다리 뒤, 종아리와 발
+골반|음부신경|음부신경|Pudendal nerve|Pudendal nerve>Sacrum;Hip bone|S2~S4|큰궁둥구멍으로 나와 궁둥뼈가시를 돌아 작은궁둥구멍으로 다시 들어간다|샅의 근육, 바깥항문조임근, 바깥요도조임근|샅과 바깥생식기관
+엉덩이|위볼기신경|상둔신경|Superior gluteal nerve|Superior gluteal nerve>Hip bone;Sacrum|L4~S1|큰궁둥구멍에서 궁둥구멍근 위로 나온다|중간볼기근, 작은볼기근, 넙다리근막긴장근|피부감각 없음. 다치면 걸을 때 골반이 반대쪽으로 처진다
+엉덩이|아래볼기신경|하둔신경|Inferior gluteal nerve|~~Gluteus maximus muscle;Piriformis muscle|L5~S2|큰궁둥구멍에서 궁둥구멍근 아래로 나온다|큰볼기근|없음
+엉덩이|깊은 엉덩이근육으로 가는 신경|이상근·내폐쇄근·대퇴방형근신경|Nerves to deep gluteal muscles|Nerve to piriformis muscle;Nerve to quadratus femoris muscle>Sacrum;Hip bone;Femur|궁둥구멍근신경 S1~S2, 속폐쇄근신경 L5~S2, 넙다리네모근신경 L4~S1|엉치신경얼기에서 바로 각 근육으로 간다|궁둥구멍근, 속폐쇄근·위쌍둥이근, 넙다리네모근·아래쌍둥이근|엉덩관절
+엉덩이|볼기피부신경|둔피신경|Cluneal nerves|~~Sacrum;Hip bone|위: L1~L3 뒤가지. 중간: S1~S3 뒤가지. 아래: 뒤넙다리피부신경의 가지|위볼기피부신경은 엉덩뼈능선 뒤쪽을 넘어 내려온다|없음|엉덩이 피부
+엉덩이|궁둥신경|좌골신경|Sciatic nerve|Sciatic nerve>Sacrum;Hip bone;Femur|L4~S3 (엉치신경얼기)|큰궁둥구멍으로 나와 보통 궁둥구멍근 아래를 지나 넓적다리 뒤 가운데로 내려가고, 대개 오금 위에서 정강신경과 온종아리신경으로 갈라진다|넓적다리 뒤 근육, 갈래를 통해 종아리와 발의 모든 근육|갈래를 통해 종아리(안쪽 제외)와 발. 몸에서 가장 굵은 신경
+넓적다리|넙다리신경|대퇴신경|Femoral nerve|Femoral nerve;Anterior cutaneous branches of femoral nerve>Hip bone;Femur|L2~L4|큰허리근과 엉덩근 사이를 내려와 샅고랑인대 밑으로 나온다. 넙다리동맥의 가쪽에 있다|엉덩근, 넙다리네갈래근, 넙다리빗근, 두덩근|넓적다리 앞쪽과 안쪽 피부, 두렁신경을 통해 종아리 안쪽
+넓적다리|폐쇄신경|폐쇄신경|Obturator nerve|Obturator nerve;* branch of obturator nerve>Hip bone;Femur|L2~L4|폐쇄구멍 위쪽 틈을 지나 넓적다리 안쪽으로 간다|모음근들, 두덩정강근, 바깥폐쇄근|넓적다리 안쪽 피부
+넓적다리|가쪽넙다리피부신경|외측대퇴피신경|Lateral femoral cutaneous nerve|Lateral femoral cutaneous nerve>Hip bone;Femur|L2~L3|앞위엉덩뼈가시 가까이에서 샅고랑인대 밑이나 속을 지난다|없음|넓적다리 가쪽 피부. 꽉 끼는 옷이나 벨트에 눌려 저릴 수 있다
+넓적다리|뒤넙다리피부신경|후대퇴피신경|Posterior femoral cutaneous nerve|Posterior femoral cutaneous nerve>Sacrum;Hip bone;Femur|S1~S3|궁둥구멍근 아래로 나와 넓적다리 뒤 가운데를 내려간다|없음|엉덩이 아래쪽, 넓적다리 뒤, 오금 피부
+종아리|두렁신경|복재신경|Saphenous nerve|Saphenous nerve;* of saphenous nerve>Femur;Tibia|넙다리신경 (L3~L4)|모음근굴을 지나 무릎 안쪽에서 피부밑으로 나와 큰두렁정맥과 함께 내려간다|없음|무릎 안쪽, 종아리 안쪽, 발 안쪽 가장자리
+종아리|정강신경|경골신경|Tibial nerve|Tibial nerve>Tibia;Fibula;Calcaneus|L4~S3 (궁둥신경)|오금 가운데를 지나 가자미근 밑으로, 안쪽복사 뒤 발목굴로 내려간다|종아리 뒤쪽 근육 전부, 가지를 통해 발바닥 근육|발꿈치와 발바닥. 오금 가운데는 깊게 누르지 않는다
+종아리|온종아리신경|총비골신경|Common fibular (peroneal) nerve|Common fibular nerve>Fibula;Tibia|L4~S2 (궁둥신경)|넙다리두갈래근 힘줄을 따라 내려가 종아리뼈목을 피부 바로 밑에서 돈다|가지를 통해 종아리 앞쪽과 가쪽 근육. 넙다리두갈래근 짧은갈래도 이 신경 부분이 맡는다|종아리 가쪽 위 피부. 종아리뼈목을 누르면 발처짐이 생길 수 있다
+종아리|깊은종아리신경|심비골신경|Deep fibular nerve|Deep fibular nerve;Muscular branches of deep fibular nerve;Dorsal digital branches of deep fibular nerve>Tibia;Fibula|온종아리신경 (L4~S1)|종아리 앞칸에서 앞정강동맥과 함께 내려간다|앞정강근, 긴엄지폄근, 긴발가락폄근, 셋째종아리근, 짧은발가락폄근|첫째와 둘째 발가락 사이 피부
+종아리|얕은종아리신경|천비골신경|Superficial fibular nerve|Superficial fibular nerve;Medial dorsal cutaneous nerve of foot;Intermediate dorsal cutaneous nerve of foot;Dorsal digital branches of superficial fibular nerve>Tibia;Fibula|온종아리신경 (L5~S1)|종아리 가쪽칸을 내려가 종아리 아래 1/3에서 피부밑으로 나온다|긴종아리근, 짧은종아리근|종아리 앞가쪽 아래와 발등 대부분
+종아리|장딴지신경|비복신경|Sural nerve|Sural nerve;Medial sural cutaneous nerve;Sural communicating branch of common fibular nerve>Tibia;Fibula;Calcaneus|정강신경과 온종아리신경의 가지가 합쳐짐 (S1~S2)|장딴지 뒤를 내려가 바깥복사 뒤를 지난다|없음|종아리 뒤가쪽 아래와 발 가쪽 가장자리
+발|안쪽발바닥신경|내측족저신경|Medial plantar nerve|Medial plantar nerve;*plantar digital branches of medial plantar nerve>Calcaneus;*metatarsal bone|정강신경|엄지벌림근 밑을 지나 발바닥 안쪽으로 간다|엄지벌림근, 짧은발가락굽힘근, 짧은엄지굽힘근, 첫째 벌레근|발바닥 안쪽과 엄지~넷째 발가락 안쪽 절반
+발|가쪽발바닥신경|외측족저신경|Lateral plantar nerve|Lateral plantar nerve;*plantar digital branches of lateral plantar nerve>Calcaneus;*metatarsal bone|정강신경|짧은발가락굽힘근과 발바닥네모근 사이로 발바닥 가쪽을 향한다|안쪽발바닥신경이 맡지 않는 나머지 발바닥 근육|발바닥 가쪽과 새끼발가락, 넷째 발가락 가쪽 절반

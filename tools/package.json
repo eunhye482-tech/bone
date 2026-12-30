@@ -1,0 +1,9 @@
+{
+  "name": "bone-tools",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "^24.43.1",
+    "three": "^0.180.0"
+  }
+}

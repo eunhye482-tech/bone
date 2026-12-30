@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>인체 암기장</title>
+<meta name="claude:search" content="뼈, 관절, 인대, 근육, 신경, 림프를 위치 그림과 함께 외우는 휴대폰용 한국어 해부학 학습 앱. 찾아보기, 암기 카드, 4지선다 퀴즈, 외운 개수 기록이 있다. 검은 첫 화면에 반은 근육, 반은 뼈대인 인체 그림이 있고 계통마다 색이 다르다. 해부학 도감, 플래시카드.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17181c);--ink:light-dark(#17181c,#f3f1ee);--mute:light-dark(#5d5f66,#a9abb3);--line:light-dark(#e3e1dd,#33353c);--soft:light-dark(#f4f2ee,#23252b);
+--bone:light-dark(#3a55d9,#92a3ff);--joint:light-dark(#0a777b,#4fc9cd);--lig:light-dark(#b3217a,#f283c3);--muscle:light-dark(#c42732,#ff8088);--nerve:light-dark(#8f6200,#f2b93b);--lymph:light-dark(#137c46,#5fd294)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0;text-align:inherit}
+:focus-visible{outline:3px solid var(--c,var(--ink));outline-offset:2px}
+main{max-width:680px;margin:auto;min-height:100%;padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+h1,h2,p{margin:0}h1{font-size:32px;line-height:1.12;font-weight:800;letter-spacing:-.02em}h2{font-size:20px;font-weight:750;line-height:1.3}
+.pad{padding-inline:18px}
+nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+nav div{max-width:680px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr)}
+nav button{height:62px;text-align:center;font-size:14px;font-weight:600;color:var(--mute)}nav svg{display:block;margin:0 auto 3px;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav [aria-current]{color:var(--ink);font-weight:800}
+.hero{background:#17181c;color:#fff;position:relative;height:min(112vw,560px);overflow:hidden}
+.hero img{position:absolute;right:50%;transform:translateX(50%);bottom:0;height:100%;max-width:none}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:58%;background:linear-gradient(transparent,#17181c 82%)}
+.hero section{position:absolute;inset:auto 18px 20px;z-index:1}.hero p{margin-top:6px;color:#d8d6d2}
+.go{display:block;width:100%;min-height:54px;border-radius:14px;background:var(--ink);color:var(--bg);font-weight:750;font-size:17px;text-align:center;padding:12px 16px}
+.hero .go{background:#fff;color:#17181c;margin-top:16px}
+.sys{display:grid;gap:0}.sys button{--p:0%;display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.sys b{font-size:22px;font-weight:800;color:var(--c)}.sys i{display:block;height:10px;border-radius:5px;background:var(--soft);overflow:hidden}.sys i::before{content:"";display:block;height:100%;width:var(--p);background:var(--c);border-radius:5px}
+.sys span,.mute{color:var(--mute);font-size:14px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 18px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;height:44px;padding:0 15px;border-radius:22px;background:var(--soft);font-weight:600;font-size:15px}.chips [aria-pressed=true]{background:var(--c,var(--ink));color:var(--bg)}
+.top{position:sticky;top:0;background:var(--bg);padding-block:12px 8px;z-index:3;padding-top:calc(12px + env(safe-area-inset-top,0px))}
+input[type=search]{width:100%;height:50px;border:2px solid var(--line);border-radius:14px;background:var(--bg);padding:0 15px;font-size:16px}
+.row{display:grid;grid-template-columns:76px 1fr auto;gap:14px;align-items:center;width:100%;padding:9px 18px;border-bottom:1px solid var(--line)}
+.row b{display:block;font-size:17px;line-height:1.3}.ok{color:var(--c);font-weight:750;font-size:14px}
+.pic{display:block;width:100%;aspect-ratio:4/5;background:#fff;background-size:300% 400%;border-radius:12px;border:1px solid var(--line)}
+.row .pic{border-radius:9px;background-size:300% 400%}
+.big{border-radius:0;border-width:0 0 1px;max-height:none}
+.tag{color:var(--c);font-weight:750;font-size:15px}
+dl{margin:0}dt{color:var(--c);font-weight:750;font-size:15px;margin-top:16px}dd{margin:2px 0 0;font-size:17px;line-height:1.6}
+.note{background:var(--soft);border-radius:12px;padding:11px 14px;font-size:15px;margin-top:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.alt{background:var(--soft);color:var(--ink)}
+.back{height:44px;font-weight:650;padding-right:14px}
+.opt{display:block;width:100%;min-height:54px;border:2px solid var(--line);border-radius:14px;padding:10px 15px;font-weight:650;font-size:17px;margin-top:9px}
+.opt.yes{border-color:var(--lymph);background:var(--lymph);color:var(--bg)}.opt.no{border-color:var(--muscle);color:var(--muscle)}
+.bar{height:6px;background:var(--soft)}.bar i{display:block;height:100%;background:var(--c,var(--ink))}
+.stack>*+*{margin-top:14px}.zoom{position:fixed;inset:0;background:#fff;overflow:auto;z-index:9}.zoom .pic{width:200%;border:0;border-radius:0}.zoom button.x{position:fixed;right:14px;top:calc(14px + env(safe-area-inset-top,0px));height:46px;padding:0 18px;border-radius:23px;background:#17181c;color:#fff;font-weight:700;z-index:10}
+</style></head><body><main id="app"><div class="hero"><img src="img/hero.webp" alt=""><section><h1>인체 암기장</h1><p>불러오는 중입니다</p></section></div></main>
+<nav aria-label="메뉴"><div id="nav"></div></nav>
+<script>{
+const S={bone:['뼈',['개수(온몸)','위치와 모양','만져지는 곳과 기억할 점']],joint:['관절',['종류','만나는 뼈','움직임']],lig:['인대',['붙는 곳','하는 일과 기억할 점']],muscle:['근육',['이는곳','닿는곳','신경','작용']],nerve:['신경',['뿌리·나오는 곳','지나는 길','운동','감각']],lymph:['림프',['위치','받는 곳','보내는 곳']]};
+const R=['머리','목','어깨','위팔','아래팔','손','가슴·배','등·허리','골반','엉덩이','넓적다리','종아리','발'];
+const app=document.getElementById('app'),nav=document.getElementById('nav'),esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let D=[],by={},st={},ui={s:'',r:'',q:'',cs:'',cr:'',dir:0},card=null,quiz=null,listY=0;
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('bone.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('bone.'+k,JSON.stringify(v))}catch{}}};
+const day=()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)},GAP=[0,1,3,7,14,30,60];
+const lv=id=>st[id]?.[0]||0,mark=(id,ok)=>{const l=ok?Math.min(lv(id)+1,6):0;st[id]=[l,day()+GAP[l],Date.now()];save()},wipe=id=>{st[id]=[0,0,Date.now()];save()};
+// 기록은 이 기기와 계정(db) 두 곳에 두고, 항목마다 더 나중에 바뀐 쪽을 쓴다.
+let ref=null,timer=0,busy=false,saved='';
+const merge=o=>{let ch=false;for(const id in o||{}){const a=o[id],b=st[id];if(Array.isArray(a)&&(!b||(a[2]||0)>(b[2]||0))){st[id]=a.slice();ch=true}}return ch};
+const push=async()=>{if(!ref||busy)return;busy=true;const t=JSON.stringify(st);try{const n=await ref.get();if(n.exists)merge(n.data().st);await ref.set({st:JSON.parse(JSON.stringify(st))});saved='account';if(JSON.stringify(st)!==t)store.set('st',st)}catch{saved='error'}busy=false;note();if(JSON.stringify(st)!==t)later()};
+const later=()=>{clearTimeout(timer);timer=setTimeout(push,1200)},save=()=>{store.set('st',st);later()};
+const NOTE={'':'외운 기록은 이 기기에 저장됩니다.',account:'외운 기록은 계정에 저장되어 다른 기기에서도 이어집니다.',error:'계정에 저장하지 못했습니다. 기록은 이 기기에 남아 있습니다.'},note=()=>{const n=document.getElementById('note');if(n)n.textContent=NOTE[saved]};
+const link=async()=>{try{const[db,u]=await Promise.all([window.claude?.use?.('db'),window.claude?.use?.('user')]);const id=u&&await u.id();if(!db||!id)return;ref=db.doc('data/users/'+id+'/progress');const n=await ref.get();if(n.exists&&merge(n.data().st)){store.set('st',st);if(cur=='home'||cur=='find')draw(1)}saved='account';note();const a=n.exists?n.data().st||{}:{};if(Object.keys(st).some(k=>!a[k]||(st[k][2]||0)>(a[k][2]||0)))later()}catch{saved='error';note()}};
+const cv=s=>s?`style="--c:var(--${s})"`:'';
+const pic=(e,c='',hide)=>`<span class="pic ${c}" role="img" aria-label="${hide?'위치 그림':esc(e.k)+' 위치 그림'}" style="background-image:url(img/${e.sh}.webp);background-position:${e.c%3*50}% ${(e.c/3|0)*100/3}%"></span>`;
+const chips=(name,opts,cur)=>`<div class="chips" role="group">${opts.map(([v,t])=>`<button data-chip="${name}" data-v="${v}" aria-pressed="${v===cur}" ${cv(S[v]?v:'')}>${t}</button>`).join('')}</div>`;
+const sysOpts=[['','전체'],...Object.entries(S).map(([k,v])=>[k,v[0]])],regOpts=[['','온몸'],...R.map(x=>[x,x])];
+const facts=e=>`<dl>${S[e.s][1].map((t,i)=>`<dt>${t}</dt><dd>${esc(e.f[i])}${e.s=='bone'&&!i?'개':''}</dd>`).join('')}</dl>${e.a?`<p class="note">이 구조는 인체 모형에 따로 들어 있지 않아, ${e.s=='joint'?'관절을 이루는 뼈를':'관련된 뼈나 근육을'} 옅은 색으로 칠하고 자리를 표시했습니다.</p>`:''}`;
+const names=e=>`<p class="tag">${S[e.s][0]} · ${e.r}</p><h1>${esc(e.k)}</h1><p class="mute">${esc(e.o)} · ${esc(e.e)}</p>`;
+const pool=(s,r)=>D.filter(e=>(!s||e.s==s)&&(!r||e.r==r));
+const V={
+home(){const n=D.filter(e=>lv(e.id)).length,due=D.filter(e=>lv(e.id)&&st[e.id][1]<=day()).length;
+ return `<div class="hero"><img src="img/hero.webp" alt="왼쪽 반은 근육, 오른쪽 반은 뼈와 신경을 보여 주는 인체"><section><h1>인체 암기장</h1><p>${D.length}개 중 ${n}개를 외웠습니다${due?`. 오늘 복습할 것 ${due}개`:''}</p><button class="go" data-go="card">${n?'이어서 외우기':'외우기 시작'}</button></section></div>
+ <div class="pad sys" style="padding-top:10px">${Object.entries(S).map(([k,v])=>{const p=pool(k),m=p.filter(e=>lv(e.id)).length;return `<button data-sys="${k}" ${cv(k)}><b>${v[0]}</b><i style="--p:${p.length?m/p.length*100:0}%"></i><span>${m} / ${p.length}</span></button>`}).join('')}</div>
+ <p class="pad mute" id="note" style="padding-top:18px">${NOTE[saved]}</p><p class="pad mute" style="padding-top:8px">공부용 자료이며 진단이나 치료에 쓰지 않습니다. 그림: BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan, Z-Anatomy - The open source atlas of anatomy - CC-BY-SA 4.0. 두 모형에 색을 입혀 새로 그렸으며 그림은 CC BY-SA 4.0입니다. 뇌신경 모형: University of Dundee, CAHID (CC BY 4.0).</p>`},
+find(){return `<div class="top"><div class="pad"><input type="search" id="q" placeholder="이름으로 찾기 (승모근, 등세모근, trapezius)" aria-label="이름으로 찾기" value="${esc(ui.q)}"></div>${chips('s',sysOpts,ui.s)}${chips('r',regOpts,ui.r)}</div><div id="list">${list()}</div>`},
+card(){if(!card||!by[card.id])next();const top=`<div class="top" style="position:static">${chips('cs',sysOpts,ui.cs)}${chips('cr',regOpts,ui.cr)}</div>`;
+ if(!card.id)return top+`<div class="pad stack" style="padding-top:30px"><h1>여기는 다 외웠습니다</h1><p>다른 계통이나 부위를 고르거나 퀴즈로 확인해 보세요.</p><button class="go" data-go="quiz">퀴즈 풀기</button></div>`;
+ const e=by[card.id];return top+`<div class="pad stack" ${cv(e.s)}><button data-flip style="display:block;width:100%">${pic(e,'',!card.open)}</button>${card.open?`<div>${names(e)}${facts(e)}</div><div class="two"><button class="go alt" data-ans="0">아직 몰라요</button><button class="go" data-ans="1">외웠어요</button></div>`:`<h2>색칠한 ${S[e.s][0]}의 이름과 내용을 떠올려 보세요</h2><button class="go" data-flip>답 보기</button>`}<p class="mute">${pool(ui.cs,ui.cr).filter(x=>!lv(x.id)).length}개 남음</p></div>`},
+quiz(){if(!quiz)return `<div class="top" style="position:static">${chips('cs',sysOpts,ui.cs)}${chips('cr',regOpts,ui.cr)}</div><div class="pad stack" style="padding-top:16px"><h1>퀴즈 10문제</h1><p>그림을 보고 이름을 맞히는 문제와 설명을 보고 맞히는 문제가 섞여 나옵니다. 틀린 것은 암기 카드로 돌아갑니다.</p><button class="go" data-qstart>시작</button></div>`;
+ if(quiz.i>=quiz.q.length){const w=quiz.q.filter(x=>x.pick!==x.id);return `<div class="pad stack" style="padding-top:30px"><h1>${quiz.q.length}문제 중 ${quiz.q.length-w.length}개 맞음</h1>${w.length?'<h2>다시 볼 것</h2>':''}</div>${w.map(x=>row(by[x.id])).join('')}<div class="pad" style="padding-top:18px"><button class="go" data-qstart>다시 풀기</button><button class="go alt" style="margin-top:10px" data-qend>범위 바꾸기</button></div>`}
+ const x=quiz.q[quiz.i],e=by[x.id],T=S[e.s][1];return `<div class="bar"><i style="width:${(quiz.i+(x.pick?1:0))/quiz.q.length*100}%"></i></div><div class="pad" style="padding-top:12px" ${cv(e.s)}>${x.t<0||x.pick?`<div style="max-width:${x.pick?380:300}px;margin:auto">${pic(e,'',!x.pick)}</div>`:''}<h2 style="margin-top:12px">${x.t<0?`색칠한 ${S[e.s][0]}의 이름은?`:`${T[x.t]}: ${esc(e.f[x.t])}`}</h2>${x.t<0?'':`<p class="mute">무엇에 대한 설명일까요?</p>`}${x.o.map(o=>`<button class="opt ${x.pick?o==x.id?'yes':o==x.pick?'no':'':''}" data-pick="${o}" ${x.pick?'disabled':''}>${esc(by[o].k)}</button>`).join('')}${x.pick?`${facts(e)}<button class="go" style="margin-top:16px" data-qnext>${quiz.i+1<quiz.q.length?'다음 문제':'결과 보기'}</button>`:''}</div>`},
+item(id){const e=by[id],p=pool(ui.s,ui.r),i=p.indexOf(e);return `<div ${cv(e.s)}><div class="pad"><button class="back" data-back>‹ 목록으로</button></div><button data-zoom="${id}" style="display:block;width:100%" aria-label="그림 크게 보기">${pic(e,'big')}</button><div class="pad stack" style="padding-top:16px"><div><p class="mute">${e.w}</p>${names(e)}${facts(e)}</div><button class="go ${lv(id)?'alt':''}" data-know="${id}">${lv(id)?'외움 표시 지우기':'외웠어요'}</button><div class="two">${[[p[i-1],'‹ '],[p[i+1],'']].map(([n,a],j)=>n&&i>=0?`<button class="go alt" data-item="${n.id}">${a}${esc(n.k)}${j?' ›':''}</button>`:'<span></span>').join('')}</div></div></div>`}};
+const row=e=>`<button class="row" data-item="${e.id}" ${cv(e.s)}>${pic(e)}<span><b>${esc(e.k)}</b><span class="mute">${esc(e.o)} · ${esc(e.e)}</span></span><span class="ok">${lv(e.id)?'외움':''}</span></button>`;
+const list=()=>{const q=ui.q.trim().toLowerCase().replace(/\s/g,''),L=pool(ui.s,ui.r).filter(e=>!q||(e.k+e.o+e.e).toLowerCase().replace(/\s/g,'').includes(q));return `<p class="pad mute" style="padding-block:8px">${L.length}개</p>`+(L.length?L.map(row).join(''):'<p class="pad">찾는 이름이 없습니다. 다른 이름이나 부위로 찾아보세요.</p>')};
+const next=()=>{const p=pool(ui.cs,ui.cr),not=card?.id,d=p.filter(e=>lv(e.id)&&st[e.id][1]<=day()&&e.id!=not),n=p.filter(e=>!lv(e.id)),again=n.filter(e=>st[e.id]),fresh=n.filter(e=>!st[e.id]);
+ const c=(ui.n=(ui.n||0)+1)%4==0&&again.find(e=>e.id!=not)||d[0]||fresh.find(e=>e.id!=not)||again.find(e=>e.id!=not)||n[0];card={id:c?.id||'',open:false}};
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const mkQuiz=()=>{const p=shuf(pool(ui.cs,ui.cr)).slice(0,10);quiz={i:0,q:p.map(e=>{const t=e.a||Math.random()<.35?(e.s=='bone'?1:Math.random()*e.f.length|0):-1,same=D.filter(x=>x!=e&&x.s==e.s&&x.f[t]!==e.f[t]||x!=e&&x.s==e.s&&t<0);
+ const o=[...shuf(same.filter(x=>x.r==e.r)).slice(0,3)];for(const x of shuf(same))if(o.length<3&&!o.includes(x))o.push(x);return{id:e.id,t,o:shuf([e.id,...o.map(x=>x.id)])}})}};
+const TABS=[['home','오늘','M4 11l8-7 8 7v9H4z'],['find','찾아보기','M11 4a7 7 0 100 14 7 7 0 000-14zM16 16l5 5'],['card','암기 카드','M4 7h12v13H4zM8 7V4h12v13h-4'],['quiz','퀴즈','M9 9a3 3 0 114 3c-1 .5-1 1-1 2M12 18v.1']];
+let cur='';
+const draw=(keep)=>{const h=location.hash.slice(1),v=by[h]?'item':V[h]&&h!='item'?h:'home';app.innerHTML=V[v](h);nav.innerHTML=TABS.map(([k,t,d])=>`<button data-go="${k}" ${k==v||v=='item'&&k=='find'?'aria-current="page"':''}><svg viewBox="0 0 24 24"><path d="${d}"/></svg>${t}</button>`).join('');
+ if(!keep)scrollTo(0,v=='find'&&cur=='item'?listY:0);for(const b of app.querySelectorAll('.chips [aria-pressed=true]'))b.parentNode.scrollLeft=b.offsetLeft-b.parentNode.offsetLeft-60;cur=v};
+const go=h=>{if(cur=='find')listY=scrollY;location.hash==='#'+h?draw():location.hash=h};
+addEventListener('hashchange',()=>draw());
+addEventListener('input',e=>{if(e.target.id=='q'){ui.q=e.target.value;document.getElementById('list').innerHTML=list()}});
+addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.go)go(d.go);else if(d.sys){ui.s=d.sys;ui.r='';ui.q='';listY=0;cur='';go('find')}else if(d.chip){ui[d.chip]=d.v;store.set('ui',{cs:ui.cs,cr:ui.cr});if(d.chip[0]=='c')card=null;draw(1)}
+ else if(d.item)go(d.item);else if('back'in d)go('find');else if('flip'in d){card.open=!card.open;draw(1)}else if(d.ans){mark(card.id,d.ans=='1');next();draw()}
+ else if('qstart'in d){mkQuiz();draw()}else if('qend'in d){quiz=null;draw()}else if(d.pick){const x=quiz.q[quiz.i];x.pick=d.pick;if(d.pick!=x.id)mark(x.id,false);draw(1)}else if('qnext'in d){quiz.i++;draw()}
+ else if(d.know){if(lv(d.know))wipe(d.know);else mark(d.know,true);draw(1)}
+ else if(d.zoom){const z=document.createElement('div');z.className='zoom';z.innerHTML=pic(by[d.zoom])+'<button class="x">닫기</button>';document.body.append(z);z.scrollLeft=innerWidth/2}else if(b.className=='x')b.parentNode.remove()});
+st=store.get('st',{});Object.assign(ui,store.get('ui',{}));
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({ui,card,quiz}));
+fetch('data.json').then(r=>r.json()).then(j=>{D=j.map(([id,s,r,k,o,e,a,sh,c,f,w])=>({id,s,r,k,o,e,a,sh,c,f,w}));for(const e of D)by[e.id]=e;
+ const boot=d=>{if(d?.ui)Object.assign(ui,d.ui);card=d?.card||null;quiz=d?.quiz?.q?.every(x=>by[x.id]&&x.o.every(o=>by[o]))?d.quiz:null;draw();link()};hot?.ready?hot.ready(boot):boot(hot?.data)}).catch(()=>{app.innerHTML='<div class="pad stack" style="padding-top:40px"><h1>자료를 불러오지 못했습니다</h1><p>인터넷 연결을 확인하고 다시 열어 주세요.</p></div>'});
+}</script></body></html>

@@ -1,0 +1,11 @@
+import http from 'http';import fs from 'fs';import path from 'path';import pp from 'puppeteer-core';
+const root=path.resolve(import.meta.dirname,'..'),ty={'.html':'text/html','.json':'application/json','.webp':'image/webp'};
+const srv=http.createServer((q,s)=>{const u=q.url=='/'?'/index.html':q.url;fs.readFile(path.join(root,u),(e,b)=>{s.writeHead(e?404:200,{'content-type':ty[path.extname(u)]||''});s.end(b||'')})}).listen(0);
+const br=await pp.launch({executablePath:process.env.CHROME,args:['--no-sandbox']});
+const p=await br.newPage();p.on('pageerror',e=>console.log('ERR',e.message));await p.setViewport({width:390,height:844,deviceScaleFactor:1});
+await p.evaluateOnNewDocument(()=>{/*stub*/const D={};const doc=k=>({get:async()=>({exists:k in D,data:()=>D[k]}),set:async v=>{D[k]=v;window.__D=D}});window.claude={use:async n=>n=='db'?{doc}:n=='user'?{id:async()=>'u1'}:null}});const u=`http://127.0.0.1:${srv.address().port}/`;fs.mkdirSync('/tmp/s',{recursive:true});let n=0;const snap=async(full)=>{await new Promise(r=>setTimeout(r,350));await p.screenshot({path:`/tmp/s/${n++}.png`,fullPage:!!full})};
+const click=s=>p.evaluate(s=>document.querySelector(s).click(),s);
+await p.goto(u);await p.waitForSelector('.sys');await snap(1);await click('[data-sys=lig]');await snap();await click('#list .row:nth-of-type(6)');await snap(1);
+await click('[data-go=card]');await snap();await click('[data-flip]');await snap(1);await click('[data-ans="1"]');await click('[data-go=quiz]');await new Promise(r=>setTimeout(r,200));await click('[data-qstart]');await snap(1);await click('[data-pick]');await snap(1);
+for(let i=0;i<9;i++){await click('[data-qnext]');await click('[data-pick]')}await click('[data-qnext]');await snap();
+await new Promise(r=>setTimeout(r,1600));console.log('db',await p.evaluate(()=>JSON.stringify(window.__D)));await click('[data-go=home]');await snap(1);await p.emulateMediaFeatures([{name:'prefers-color-scheme',value:'dark'}]);await click('[data-sys=nerve]');await snap();await p.setViewport({width:360,height:740});await click('#list .row:nth-of-type(9)');await snap(1);console.log('overflow',await p.evaluate(()=>document.documentElement.scrollWidth));await br.close();srv.close();

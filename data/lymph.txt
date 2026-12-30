@@ -1,0 +1,45 @@
+# region|한글|옛용어|English|mesh|위치|받는 곳|보내는 곳
+머리|뒤통수림프절|후두림프절|Occipital nodes|Occipital nodes|뒤통수뼈 아래, 등세모근이 붙는 곳 가까이|머리덮개 뒤쪽|깊은목림프절
+머리|꼭지림프절(귀뒤림프절)|유양돌기림프절|Mastoid (retro-auricular) nodes|Mastoid nodes|귀 뒤 꼭지돌기 위|귓바퀴 뒤쪽, 그 위 머리덮개|깊은목림프절
+머리|귀밑샘림프절|이하선림프절|Parotid nodes|*parotid nodes;Pre-auricular nodes;Infra-auricular nodes|귀 앞과 귀밑샘 속|이마, 관자, 눈꺼풀, 귀 앞쪽|깊은목림프절
+머리|얼굴림프절|안면림프절|Facial nodes|Bucinator node;Nasolabial node;Mandibular node|볼근과 코입술고랑, 아래턱뼈 위의 얼굴혈관을 따라|눈꺼풀, 코, 뺨|턱밑림프절
+머리|턱밑림프절|악하림프절|Submandibular nodes|Submandibular nodes|아래턱뼈 아래, 턱밑샘 둘레|뺨, 코옆, 입술, 잇몸, 혀 옆쪽|깊은목림프절
+머리|턱끝밑림프절|이하림프절|Submental nodes|Submental nodes|턱끝 아래, 두힘살근 앞힘살 사이|아랫입술 가운데, 턱끝, 혀끝, 입바닥|턱밑림프절, 깊은목림프절
+머리|편도(목구멍편도)|구개편도|Palatine tonsil|Palatine tonsil|입안 뒤쪽 양옆, 입천장활 사이|들어오는 림프관이 없고 입과 목으로 들어온 것을 직접 감시한다|깊은목림프절(목정맥두힘살근림프절)
+목|얕은목림프절(앞·가쪽)|천경림프절|Superficial cervical nodes|Superficial anterior cervical nodes;Superficial lateral cervical nodes|바깥목정맥과 앞목정맥을 따라 목빗근 겉|귀 아래, 귀밑샘 부위, 목 피부|깊은목림프절
+목|깊은가쪽목림프절(위)|상심경림프절|Superior deep lateral cervical nodes|Jugulodigastric node;Lateral superior jugular node|속목정맥 위쪽을 따라 목빗근 깊은 곳. 턱뼈각 아래의 목정맥두힘살근림프절이 대표적|머리와 목의 림프절, 편도, 혀|아래 깊은목림프절, 목림프줄기
+목|깊은가쪽목림프절(아래)|하심경림프절|Inferior deep lateral cervical nodes|Inferior deep lateral cervical nodes;Anterior inferior jugular nodes|속목정맥 아래쪽을 따라|위쪽 깊은목림프절, 머리와 목 전체|목림프줄기 → 왼쪽은 가슴림프관, 오른쪽은 오른림프관
+목|깊은앞목림프절|전경심림프절|Deep anterior cervical nodes|Thyroid nodes;Pretracheal nodes;Paratracheal cervical nodes|후두, 숨통, 갑상샘 앞과 옆|후두, 숨통, 갑상샘|아래 깊은목림프절
+목|인두뒤림프절|후인두림프절|Retropharyngeal nodes|Retropharyngeal nodes|인두와 척추 앞근막 사이|코안, 인두, 귀관|위 깊은목림프절
+목|빗장위림프절|쇄골상림프절|Supraclavicular nodes|Supraclavicular nodes>Clavicle|빗장뼈 위오목|목 아래쪽, 겨드랑·가슴·배에서 올라온 림프 일부|목림프줄기, 가슴림프관 또는 오른림프관. 단단한 멍울이 만져지면 마사지하지 말고 진료를 권한다
+가슴·배|가슴림프관|흉관|Thoracic duct|~Vertebra T*;First rib.l|L1~L2 앞의 가슴림프관팽대에서 시작해 척추 앞을 올라간다|두 다리, 배와 골반, 왼쪽 가슴, 왼팔, 왼쪽 머리와 목|왼쪽 정맥각(왼쪽 속목정맥과 빗장밑정맥이 만나는 곳)
+가슴·배|가슴림프관팽대|유미조|Cisterna chyli|~~Vertebra L1;Vertebra L2|L1~L2 척추뼈몸통 앞, 대동맥 오른쪽 뒤. 뚜렷하지 않은 사람도 있다|좌우 허리림프줄기, 창자림프줄기|가슴림프관
+목|오른림프관|우림프관|Right lymphatic duct|~Clavicle.r;First rib.r|오른쪽 목 아래, 빗장뼈 안쪽 끝 뒤|오른쪽 머리와 목, 오른팔, 오른쪽 가슴|오른쪽 정맥각(오른쪽 속목정맥과 빗장밑정맥이 만나는 곳)
+어깨|앞겨드랑림프절(가슴근림프절)|전액와림프절, 흉근림프절|Anterior axillary (pectoral) nodes|Anterior axillary nodes|작은가슴근 아래모서리를 따라 겨드랑이 앞벽|가슴 앞벽과 옆벽, 유방 대부분|중심·꼭대기겨드랑림프절
+어깨|뒤겨드랑림프절(어깨밑림프절)|후액와림프절, 견갑하림프절|Posterior axillary (subscapular) nodes|Posterior axillary nodes|어깨밑혈관을 따라 겨드랑이 뒤벽|등 위쪽, 어깨 뒤, 목 뒤 아래쪽|중심·꼭대기겨드랑림프절
+어깨|가쪽겨드랑림프절(위팔림프절)|외측액와림프절|Lateral axillary (humeral) nodes|Lateral axillary nodes|겨드랑정맥 옆, 위팔뼈 쪽|팔 대부분|중심·꼭대기겨드랑림프절
+어깨|중심겨드랑림프절|중심액와림프절|Central axillary nodes|Central axillary nodes|겨드랑이 가운데 지방 속|앞·뒤·가쪽겨드랑림프절|꼭대기겨드랑림프절
+어깨|꼭대기겨드랑림프절|첨액와림프절|Apical axillary nodes|Apical axillary nodes|겨드랑이 꼭대기, 작은가슴근 안쪽 위|다른 모든 겨드랑림프절|빗장밑림프줄기
+어깨|가슴근사이·빗장아래림프절|흉근간·쇄골하림프절|Interpectoral and infraclavicular nodes|Interpectoral nodes;Infraclavicular nodes|큰·작은가슴근 사이, 빗장뼈 아래 세모가슴근고랑|유방, 노쪽피부정맥을 따라 올라온 팔의 림프|꼭대기겨드랑림프절
+위팔|위팔림프절|상완림프절|Brachial nodes|Brachial nodes|위팔혈관을 따라 위팔 안쪽|팔꿈치와 아래팔|가쪽겨드랑림프절
+위팔|팔꿈치림프절|주와림프절, 활차상림프절|Cubital and supratrochlear nodes|Cubital nodes;Supratrochlear nodes|팔오금과 안쪽위관절융기 위|손과 아래팔의 안쪽|위팔림프절, 가쪽겨드랑림프절
+가슴·배|복장곁림프절|흉골방림프절|Parasternal nodes|Parasternal nodes|복장뼈 양옆, 속가슴혈관을 따라|유방 안쪽, 앞가슴벽|기관지세로칸림프줄기, 가슴림프관 또는 오른림프관
+가슴·배|갈비사이림프절|늑간림프절|Intercostal nodes|Intercostal nodes|갈비뼈머리 가까운 갈비사이 뒤쪽|가슴벽 뒤쪽, 가슴막|가슴림프관(오른쪽 위는 오른림프관)
+가슴·배|가로막림프절|횡격막림프절|Diaphragmatic nodes|Superior diaphragmatic nodes;Inferior diaphragmatic nodes|가로막 윗면과 아랫면|가로막, 간 윗면 일부|복장곁림프절, 뒤세로칸림프절, 허리림프절
+가슴·배|기관지·허파 림프절|기관지폐림프절|Bronchopulmonary and tracheobronchial nodes|Intrapulmonary nodes;* tracheobronchial nodes;Paratracheal thoracic nodes|허파 속, 숨통이 갈라지는 곳, 숨통 옆|허파, 기관지, 심장 일부|기관지세로칸림프줄기
+가슴·배|가슴세로칸림프절|종격림프절|Mediastinal nodes|Brachiocephalic nodes;Juxta-oesophageal nodes;*pericardial nodes;Prevertebral nodes;Node of arch of azygos vein;Node of ligamentum arteriosum|양쪽 허파 사이, 심장·식도·큰혈관 둘레|심장막, 식도, 가슴샘|기관지세로칸림프줄기, 가슴림프관
+가슴·배|가슴샘|흉선|Thymus|*lobe of thymus|복장뼈자루 뒤|림프를 거르는 곳이 아니라 T림프구가 자라는 곳이다|성숙한 T림프구를 혈액으로 보낸다. 사춘기 이후 점점 줄어든다
+가슴·배|지라|비장|Spleen|Spleen|왼쪽 윗배, 9~11번 갈비뼈 안쪽|림프가 아니라 혈액을 거른다|혈액은 지라정맥으로, 림프는 지라림프절로 간다. 왼쪽 아래 갈비뼈 부위는 세게 누르지 않는다
+가슴·배|복강림프절과 위 둘레 림프절|복강림프절·위림프절|Coeliac and gastric nodes|Coeliac nodes;*gastric nodes;Right gastro-omental nodes;*yloric node*;Splenic nodes;*pancrea*nodes;Cystic node|복강동맥 둘레, 위·이자·지라·쓸개 둘레|위, 간, 쓸개, 이자, 지라, 샘창자 위쪽|창자림프줄기 → 가슴림프관팽대
+가슴·배|창자간막림프절|장간막림프절|Mesenteric nodes|*mesenteric nodes;Ileocolic nodes;*caecal nodes;Appendicular nodes;*colic nodes;Sigmoid nodes|작은창자·큰창자의 창자간막 속|작은창자, 큰창자, 막창자꼬리|창자림프줄기 → 가슴림프관팽대
+가슴·배|허리림프절(대동맥·대정맥 둘레)|요림프절|Lumbar (aortic and caval) nodes|*aortic nodes;*caval nodes;Intermediate lumbar nodes|배대동맥과 아래대정맥 둘레, 허리뼈 앞|골반과 두 다리에서 올라온 림프, 콩팥, 난소·고환|허리림프줄기 → 가슴림프관팽대
+가슴·배|아래배벽림프절|하복벽림프절|Inferior epigastric nodes|Inferior epigastric nodes|아래배벽혈관을 따라 앞배벽 깊은 곳|앞배벽 아래쪽 깊은 층|바깥엉덩림프절
+골반|온엉덩림프절|총장골림프절|Common iliac nodes|*common iliac nodes|온엉덩혈관 둘레|바깥·속엉덩림프절|허리림프절
+골반|바깥엉덩림프절|외장골림프절|External iliac nodes|*external iliac nodes;Obturator nodes;(Lateral lacunar node)|바깥엉덩혈관을 따라|샅고랑림프절, 배벽 아래쪽, 골반 장기 일부|온엉덩림프절
+골반|속엉덩림프절과 엉치림프절|내장골·천골림프절|Internal iliac and sacral nodes|Superior gluteal nodes;Inferior gluteal nodes;Lateral sacral nodes|속엉덩혈관과 엉치뼈 앞|골반 장기, 샅 깊은 곳, 엉덩이|온엉덩림프절
+골반|골반 장기 둘레 림프절|방광·직장주위림프절|Visceral pelvic nodes|*vesical nodes;Pararectal nodes|방광과 곧창자 둘레|방광, 곧창자, 생식 장기 일부|속엉덩림프절
+넓적다리|얕은샅고랑림프절: 위쪽|고샅림프절, 천서혜림프절(상군)|Superficial inguinal nodes, superior group|Superolateral superficial inguinal nodes;Superomedial superficial inguinal nodes|샅고랑인대 바로 아래를 따라 가로로|배꼽 아래 배벽, 엉덩이, 샅과 바깥생식기관, 항문 아래쪽|깊은샅고랑림프절, 바깥엉덩림프절
+넓적다리|얕은샅고랑림프절: 아래쪽|고샅림프절, 천서혜림프절(하군)|Superficial inguinal nodes, inferior group|Inferior superficial inguinal nodes|큰두렁정맥 끝부분을 따라 세로로|다리의 얕은 림프 대부분|깊은샅고랑림프절, 바깥엉덩림프절
+넓적다리|깊은샅고랑림프절|고샅림프절, 심서혜림프절|Deep inguinal nodes|*deep inguinal node)|넙다리정맥 안쪽, 넓적다리근막 밑|다리의 깊은 림프, 얕은샅고랑림프절, 음경·음핵 귀두|바깥엉덩림프절
+종아리|오금림프절(얕은·깊은)|슬와림프절|Popliteal nodes|*popliteal nodes|무릎 뒤 오금 지방 속|발 가쪽과 종아리 뒤쪽(작은두렁정맥을 따라), 무릎관절|깊은샅고랑림프절
+종아리|종아리 깊은림프절(앞정강·뒤정강·종아리림프절)|경골·비골림프절|Tibial and fibular nodes|(Anterior tibial node);(Posterior tibial node);(Fibular node)|종아리 깊은 혈관을 따라. 없는 사람도 많다|발과 종아리 깊은 층|오금림프절

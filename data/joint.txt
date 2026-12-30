@@ -1,0 +1,38 @@
+# region|한글|옛용어|English|mesh|종류|만나는 뼈|움직임
+머리|머리뼈 봉합|두개봉합|Cranial sutures|~Frontal bone;Parietal bone>Occipital bone;Temporal bone|섬유관절(봉합)|이마뼈·마루뼈·뒤통수뼈·관자뼈 등 머리뼈끼리. 시상봉합, 관상봉합, 시옷봉합, 비늘봉합|어른에서는 거의 움직이지 않는다
+머리|턱관절|악관절, 측두하악관절|Temporomandibular joint|Articular capsule of temporomandibular joint;Articular disc of temporomandibular joint>Mandible;Temporal bone|윤활관절(경첩과 미끄럼이 함께 일어남), 관절원반 있음|아래턱뼈 관절돌기 머리와 관자뼈 턱관절오목·관절결절|입 벌리기와 다물기, 앞으로 내밀기와 뒤로 당기기, 좌우로 갈기
+머리|치아확관절|치조관절|Gomphosis|~Upper*;Lower*>Mandible;Maxilla|섬유관절(못박이관절)|치아 뿌리와 위턱뼈·아래턱뼈의 이틀|거의 움직이지 않는다
+목|고리뒤통수관절|환추후두관절|Atlanto-occipital joint|~Atlas (C1)>Occipital bone|윤활관절(타원관절), 좌우 한 쌍|고리뼈 위관절면과 뒤통수뼈관절융기|고개 끄덕이기(굽힘과 폄), 약간의 옆굽힘
+목|고리중쇠관절|환축관절|Atlanto-axial joint|~Atlas (C1);Axis (C2)>Occipital bone|정중 관절은 중쇠관절, 가쪽 관절 2개는 평면관절|고리뼈와 중쇠뼈(치아돌기)|고개 좌우로 돌리기. 목 회전의 약 절반이 여기서 일어난다
+등·허리|척추사이관절|추간원판 결합|Intervertebral joints|Intervertebral disc *>Vertebra *|섬유연골결합|C2부터 S1까지 이웃한 척추뼈몸통 사이. 가운데 속질핵을 섬유테가 둘러싼다|한 마디의 움직임은 작지만 합쳐져 척주의 굽힘, 폄, 옆굽힘, 돌림이 된다
+등·허리|돌기사이관절|후관절, 추간관절|Zygapophysial (facet) joints|~Vertebra *>Sacrum|윤활관절(평면관절)|위 척추뼈의 아래관절돌기와 아래 척추뼈의 위관절돌기|목은 여러 방향, 등은 돌림과 옆굽힘, 허리는 굽힘과 폄이 주로 일어난다
+가슴·배|갈비척추관절|늑추관절|Costovertebral joints|Radiate ligament of head of rib;Costotransverse ligament>*rib;Vertebra T*|윤활관절(평면관절)|갈비뼈머리와 등뼈몸통, 갈비뼈결절과 등뼈 가로돌기(11·12번은 가로돌기와 관절하지 않음)|숨 쉴 때 갈비뼈가 오르내린다
+가슴·배|복장갈비관절|흉늑관절|Sternocostal joints|Costal cartilage of*>Body of sternum;Manubrium of sternum|첫째는 연골결합, 둘째~일곱째는 대개 윤활관절|복장뼈와 1~7번 갈비연골|숨 쉴 때 약하게 미끄러진다
+가슴·배|복장뼈자루몸통결합|흉골병체결합|Manubriosternal joint|~Manubrium of sternum;Body of sternum>*rib|연골관절(섬유연골결합)|복장뼈자루와 복장뼈몸통. 앞으로 복장뼈각을 이룬다|숨 쉴 때 아주 조금 움직인다
+어깨|복장빗장관절|흉쇄관절|Sternoclavicular joint|Articular capsule of sternoclavicular joint;Articular disc of sternoclavicular joint>Clavicle;Manubrium of sternum|윤활관절(안장관절), 관절원반 있음|빗장뼈 안쪽 끝과 복장뼈자루, 첫째 갈비연골|빗장뼈의 올림·내림, 내밂·뒤당김, 축돌림. 팔과 몸통을 잇는 유일한 뼈 관절이다
+어깨|봉우리빗장관절|견쇄관절|Acromioclavicular joint|Articular capsule of acromioclavicular joint;Articular disc of acromioclavicular joint>Clavicle;Scapula|윤활관절(평면관절)|빗장뼈 바깥 끝과 어깨뼈 봉우리|팔을 들 때 어깨뼈의 돌림과 미끄럼을 돕는다
+어깨|어깨관절(오목위팔관절)|견관절|Shoulder (glenohumeral) joint|Articular capsule of glenohumeral joint;Glenoid labrum>Humerus;Scapula|윤활관절(절구관절)|위팔뼈머리와 어깨뼈 관절오목|굽힘·폄, 벌림·모음, 안쪽·가쪽돌림, 휘돌림. 가장 많이 움직이고 그만큼 탈구가 쉽다
+어깨|어깨가슴 연결|견갑흉곽관절|Scapulothoracic articulation|~Scapula>*rib|기능적 관절(뼈끼리 이룬 진짜 관절이 아님)|어깨뼈 앞면과 갈비뼈 뒤쪽 사이의 근육면|어깨뼈의 올림·내림, 내밂·뒤당김, 위쪽·아래쪽돌림
+위팔|팔꿉관절|주관절|Elbow joint|Articular capsule of elbow joint>Humerus;Ulna;Radius|윤활관절(경첩관절)|위팔뼈와 자뼈(위팔자관절), 위팔뼈와 노뼈(위팔노관절)|굽힘과 폄
+아래팔|몸쪽노자관절|근위요척관절|Proximal radio-ulnar joint|Annular ligament of radius>Radius;Ulna|윤활관절(중쇠관절)|노뼈머리와 자뼈의 노패임|엎침과 뒤침
+아래팔|먼쪽노자관절|원위요척관절|Distal radio-ulnar joint|Articular disc of distal radio-ulnar joint;Palmar radio-ulnar ligament>Radius;Ulna|윤활관절(중쇠관절)|자뼈머리와 노뼈의 자패임|엎침과 뒤침
+손|손목관절|요골수근관절|Wrist (radiocarpal) joint|Articular capsule of radiocarpal joint>Radius;Scaphoid bone;Lunate bone;Triquetrum bone|윤활관절(타원관절)|노뼈·관절원반과 손배뼈·반달뼈·세모뼈. 자뼈는 직접 닿지 않는다|굽힘·폄, 벌림(노쪽)·모음(자쪽), 휘돌림
+손|손목뼈사이관절|수근간관절|Intercarpal joints|~Scaphoid bone;Lunate bone;Triquetrum bone;Pisiform bone;Trapezium bone;Trapezoid bone;Capitate bone;Hamate bone>Radius;Ulna;*metacarpal bone|윤활관절(대부분 평면관절)|손목뼈끼리. 몸쪽 줄과 먼쪽 줄 사이는 손목뼈중간관절이라 한다|손목의 굽힘과 폄을 돕는 미끄럼
+손|엄지 손목손허리관절|제1수근중수관절|Carpometacarpal joint of thumb|~First metacarpal bone;Trapezium bone>Scaphoid bone;Second metacarpal bone|윤활관절(안장관절)|큰마름뼈와 첫째 손허리뼈|굽힘·폄, 벌림·모음, 맞섬
+손|둘째~다섯째 손목손허리관절|수근중수관절|Carpometacarpal joints II–V|Dorsal carpometacarpal ligaments;Palmar carpometacarpal ligaments>*metacarpal bone;Hamate bone;Capitate bone;Trapezoid bone|윤활관절(평면관절)|먼쪽 줄 손목뼈와 둘째~다섯째 손허리뼈 바닥|거의 미끄럼만. 넷째와 다섯째가 조금 더 움직인다
+손|손허리손가락관절|중수지절관절|Metacarpophalangeal joints (MCP)|Articular capsules of metacarpophalangeal joints>*metacarpal bone;Proximal phalanx of*hand|윤활관절(타원관절, 엄지는 주로 경첩 운동)|손허리뼈머리와 첫마디뼈 바닥|굽힘·폄, 벌림·모음
+손|손가락뼈사이관절|지절간관절|Interphalangeal joints of hand (PIP, DIP)|Articular capsules of proximal interphalangeal joints;Articular capsules of distal interphalangeal joints>*phalanx of*hand|윤활관절(경첩관절)|손가락 마디뼈 사이. 엄지는 1개, 나머지는 몸쪽과 먼쪽 2개씩|굽힘과 폄
+골반|허리엉치관절|요천관절|Lumbosacral joint|Intervertebral disc L5-S1>Vertebra L5;Sacrum|섬유연골결합과 돌기사이관절(윤활관절)|다섯째 허리뼈와 엉치뼈|굽힘과 폄이 크다. 몸무게가 골반으로 넘어가는 곳이다
+골반|엉치엉덩관절|천장관절|Sacro-iliac joint|~Sacrum;Hip bone>Vertebra L5|앞쪽은 윤활관절, 뒤쪽은 인대로 이어진 섬유관절|엉치뼈와 볼기뼈(엉덩뼈)의 귓바퀴면|움직임은 매우 작다. 몸무게를 다리로 전달한다
+골반|두덩결합|치골결합|Pubic symphysis|Pubic symphysis;Interpubic disc>Hip bone|연골관절(섬유연골결합)|좌우 볼기뼈의 두덩뼈|거의 움직이지 않는다. 임신 때 느슨해진다
+골반|엉치꼬리관절|천미관절|Sacrococcygeal joint|Sacrococcygeal symphysis>Sacrum;Coccyx|연골관절(섬유연골결합)|엉치뼈 끝과 꼬리뼈 바닥|앉거나 분만할 때 앞뒤로 조금 움직인다
+엉덩이|엉덩관절|고관절|Hip joint|Articular capsule of hip joint;Acetabular labrum>Femur;Hip bone|윤활관절(절구관절)|넙다리뼈머리와 볼기뼈의 절구|굽힘·폄, 벌림·모음, 안쪽·가쪽돌림, 휘돌림. 어깨보다 덜 움직이지만 안정적이다
+넓적다리|무릎관절|슬관절|Knee joint|Articular capsule of knee joint;Medial meniscus;Lateral meniscus>Femur;Tibia;Patella|윤활관절(경첩관절의 변형). 안쪽·가쪽반달(반월상연골) 있음|넙다리뼈와 정강뼈, 넙다리뼈와 무릎뼈. 종아리뼈는 참여하지 않는다|굽힘과 폄, 굽힌 상태에서 약간의 돌림
+종아리|몸쪽정강종아리관절|근위경비관절|Proximal (superior) tibiofibular joint|Articular capsule of superior tibiofibular joint>Tibia;Fibula|윤활관절(평면관절)|정강뼈 가쪽관절융기와 종아리뼈머리|약간 미끄러진다
+종아리|먼쪽정강종아리결합|원위경비인대결합|Distal tibiofibular syndesmosis|Anterior tibiofibular ligament;Posterior tibiofibular ligament>Tibia;Fibula|섬유관절(인대결합)|정강뼈와 종아리뼈의 아래 끝|발목을 등쪽으로 굽힐 때 아주 조금 벌어진다
+발|발목관절|족관절, 거퇴관절|Ankle (talocrural) joint|~Talus>Tibia;Fibula|윤활관절(경첩관절)|정강뼈·종아리뼈의 아래 끝과 목말뼈도르래|발등쪽굽힘과 발바닥쪽굽힘
+발|목말밑관절|거골하관절|Subtalar (talocalcaneal) joint|Talocalcaneal interosseous ligament;Lateral talocalcaneal ligament>Talus;Calcaneus|윤활관절|목말뼈와 발꿈치뼈|안쪽번짐과 가쪽번짐
+발|발목뼈가로관절|횡족근관절, 쇼파르관절|Transverse tarsal joint|~Talus;Navicular bone;Calcaneus;Cuboid bone>Medial cuneiform bone|윤활관절 2개(목말발꿈치발배관절과 발꿈치입방관절)가 가로로 늘어선 것|목말뼈와 발배뼈, 발꿈치뼈와 입방뼈|안쪽번짐과 가쪽번짐을 돕고 발 앞부분을 비튼다
+발|발목발허리관절|족근중족관절, 리스프랑관절|Tarsometatarsal joints|Dorsal tarsometatarsal ligaments;Plantar tarsometatarsal ligaments>*metatarsal bone;*cuneiform bone;Cuboid bone|윤활관절(평면관절)|쐐기뼈 3개·입방뼈와 발허리뼈 5개|약간의 미끄럼
+발|발허리발가락관절|중족지절관절|Metatarsophalangeal joints (MTP)|Articular capsules of metatarsophalangeal joints>*metatarsal bone;Proximal phalanx of*foot|윤활관절(타원관절)|발허리뼈머리와 발가락 첫마디뼈|굽힘·폄, 약간의 벌림·모음. 걸을 때 발끝을 밀며 크게 펴진다
+발|발가락뼈사이관절|족지절간관절|Interphalangeal joints of foot|Articular capsule of interphalangeal joint of great toe;Articular capsules of*interphalangeal joints of foot>*phalanx of*foot|윤활관절(경첩관절)|발가락 마디뼈 사이. 엄지발가락은 1개, 나머지는 2개씩|굽힘과 폄
